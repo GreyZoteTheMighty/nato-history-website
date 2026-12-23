@@ -2,9 +2,9 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { fitCamera, hullToScreen } from '../lib/camera';
 import { focusBox, focusView, labelIdsFor, stepCount } from '../lib/focus';
 import { boxesIntersect, storyLayout, type StoryLayout } from '../lib/layout';
-import { loadMapState, type LoadedMapState } from '../lib/mapData';
+import { empireId, loadMapState, type LoadedMapState } from '../lib/mapData';
 import { legendFor, mapLabel, overlayVisible, storyFill } from '../lib/mapStyle';
-import { country, nameOf } from '../lib/membership';
+import { country, empireName, nameOf } from '../lib/membership';
 import siteStrings from '../data/strings.json';
 import { PAGES } from '../lib/pages';
 import type { Box } from '../lib/projection';
@@ -34,8 +34,14 @@ const ZOOM_STEP = 1.5;
 const MAX_ZOOM = 8;
 const PAN_STEP = 0.2;
 
+/** The ruler's id when a shape stands for a country's colonies ('empire-fra' → 'fra'). */
+const rulerOf = (id: string) => (id.startsWith(empireId('')) ? id.slice(empireId('').length) : null);
 /** A shape's visible name, or null for a shape with no entry in countries.json (no label, not clickable). */
-const knownName = (date: string) => (id: string) => (country(id) ? nameOf(id, date) : null);
+const knownName = (date: string) => (id: string) => {
+  const ruler = rulerOf(id);
+  if (ruler) return empireName(ruler, date);
+  return country(id) ? nameOf(id, date) : null;
+};
 
 /** True if a key press can scroll something between the focused element and the story itself. */
 function scrollsInside(target: EventTarget | null, stop: Element | null, dir: number): boolean {
@@ -312,7 +318,7 @@ export function StoryScroller({ cards }: Props) {
         markers={markers}
         lines={c.map?.line ? [{ key: 'line', d: shown.state.borderPath(c.map.line.between, c.map.line.and) }] : []}
         showing={`${c.id}#${shown.step}`}
-        onShapeClick={(id) => openDrawer({ type: 'country', id, date: c.date })}
+        onShapeClick={(id) => openDrawer({ type: 'country', id: rulerOf(id) ?? id, date: c.date })}
       />
     );
   })();

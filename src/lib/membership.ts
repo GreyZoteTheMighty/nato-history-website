@@ -20,6 +20,16 @@ export function nameOf(id: string, date: string, fallback?: string): string {
   return byId.get(id)?.name ?? fallback ?? id;
 }
 
+const EMPIRE_NAMES = {
+  gbr: 'empire.gbr', fra: 'empire.fra', bel: 'empire.bel', nld: 'empire.nld', prt: 'empire.prt',
+  esp: 'empire.esp', ita: 'empire.ita', jpn: 'empire.jpn',
+} as const;
+
+/** Name drawn on a country's colonies and other dependencies: "French Empire", or else the ruler's own name. */
+export function empireName(ruler: string, date: string): string {
+  return ruler in EMPIRE_NAMES ? t(EMPIRE_NAMES[ruler as keyof typeof EMPIRE_NAMES]) : nameOf(ruler, date);
+}
+
 /** Areas and territories whose card belongs under this country's card (countries.json `partOf`). */
 export function areasOf(id: string): Country[] {
   return countries.filter((c) => c.partOf === id);

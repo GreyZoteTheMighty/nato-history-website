@@ -93,7 +93,7 @@
           ]
         }
       ],
-      "note": "Simplified: borders at the end of the war. Colonies and other dependencies share the colour of the country that legally ruled them, even where another power occupied them in 1945."
+      "note": "Simplified: borders at the end of the war. Colonies and other dependencies are drawn as part of the empire or country that legally ruled them, even where another power occupied them in 1945."
     },
     "sourceIds": [
       "cshapes",

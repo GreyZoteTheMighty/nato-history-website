@@ -103,13 +103,13 @@
     {
       "id": "intro-1945:map-note",
       "where": "card intro-1945 (map)",
-      "text": "Simplified: borders at the end of the war. Colonies and other dependencies share the colour of the country that legally ruled them, even where another power occupied them in 1945.",
+      "text": "Simplified: borders at the end of the war. Colonies and other dependencies are drawn as part of the empire or country that legally ruled them, even where another power occupied them in 1945.",
       "sourceIds": [
         "cshapes",
         "TODO:ww2-end",
         "TODO:allied-belligerents-1945"
       ],
-      "hash": "dcc8d71202a27bcb",
+      "hash": "7aa18cfea03c0cd1",
       "status": "unchecked",
       "evidence": [],
       "note": ""

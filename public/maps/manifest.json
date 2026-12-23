@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-23",
   "licence": "CC BY-NC-SA 4.0 (derived from CShapes 2.0); Natural Earth parts are public domain",
   "states": [
     {
@@ -13,12 +13,12 @@
     },
     {
       "id": "1948-blocs",
-      "set": "world",
+      "set": "frame",
       "date": "1948-06-24",
       "bordersAsOf": "1948-06-24",
       "file": "1948-blocs.topo.json",
-      "features": 173,
-      "bytes": 152086
+      "features": 146,
+      "bytes": 484765
     },
     {
       "id": "members-1949",

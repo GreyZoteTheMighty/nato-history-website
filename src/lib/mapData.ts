@@ -1,15 +1,15 @@
 import { geoPath, type GeoProjection } from 'd3-geo';
-import { feature, mesh } from 'topojson-client';
+import { feature, merge, mesh, neighbors } from 'topojson-client';
 import type { Feature, Geometry } from 'geojson';
-import type { Topology, GeometryCollection } from 'topojson-specification';
+import type { Topology, GeometryCollection, MultiPolygon, Polygon } from 'topojson-specification';
 import { makeProjection, projectedBounds, FRAME_EXTENT, REF_WIDTH, type Box, type MapSet } from './projection';
 
 export type ShapeKind = 'state' | 'dependency';
 
 export interface ShapeProps {
-  /** Stable key for one CShapes shape (gw@startDate) or Natural Earth gap fill (ne:key). */
+  /** Stable key for one CShapes shape (gw@startDate), Natural Earth gap fill (ne:key) or joined colonies (empire:...). */
   key: string;
-  /** Site country id, e.g. 'deu', 'sun', 'grl'. */
+  /** Site country id, e.g. 'deu', 'sun', 'grl'; or 'empire-<ruler>' for joined colonies. */
   id: string;
   gw: number | null;
   kind: ShapeKind;
@@ -102,7 +102,8 @@ export function projectTopology(id: string, topo: Topology): LoadedMapState {
 
   // Most shapes are shared between map states (same key = same CShapes shape), so each is
   // projected once per projection and reused. This keeps loads fast and borders still.
-  const shapes: MapShape[] = countriesObj.geometries.map((g) => {
+  const own = countriesObj.geometries.filter((g) => !(g.properties as unknown as ShapeProps).owner);
+  const shapes: MapShape[] = own.map((g) => {
     const props = g.properties as unknown as ShapeProps;
     const ck = `${meta.set}|${props.key}`;
     let geo = geometryCache.get(ck);
@@ -113,6 +114,9 @@ export function projectTopology(id: string, topo: Topology): LoadedMapState {
     }
     return { props, ...geo };
   });
+  for (const f of empireFeatures(id, topo, countriesObj)) {
+    shapes.push({ props: f.properties, d: path(f) ?? '', bounds: path.bounds(f) as Box, hull: projectedHull(f, projection), labelAt: labelPoint(f, path) });
+  }
 
   const disputedObj = topo.objects.disputed as GeometryCollection | undefined;
   const overlays: MapOverlay[] = disputedObj
@@ -144,6 +148,38 @@ export function projectTopology(id: string, topo: Topology): LoadedMapState {
       return path(line) ?? '';
     },
   };
+}
+
+/** Id of the shapes that stand for a country's colonies and other dependencies. */
+export const empireId = (ruler: string) => `empire-${ruler}`;
+
+/**
+ * Dependencies with a known ruler (the 1945 map) are not drawn as countries of their own: those
+ * of one ruler that touch are joined into one shape, without the borders between them. Each
+ * separate block stays its own shape, so its name appears on the block being pointed at.
+ */
+function empireFeatures(stateId: string, topo: Topology, countriesObj: GeometryCollection): Feature<Geometry, ShapeProps>[] {
+  const geoms = countriesObj.geometries;
+  const propsOf = (i: number) => geoms[i].properties as unknown as ShapeProps;
+  if (!geoms.some((_, i) => propsOf(i).owner)) return [];
+  const touching = neighbors(geoms);
+  const done = new Set<number>();
+  const out: Feature<Geometry, ShapeProps>[] = [];
+  geoms.forEach((_, start) => {
+    const owner = propsOf(start).owner;
+    if (!owner || done.has(start)) return;
+    const block = [start];
+    done.add(start);
+    for (const i of block) {
+      for (const j of touching[i]) if (!done.has(j) && propsOf(j).owner === owner) { done.add(j); block.push(j); }
+    }
+    out.push({
+      type: 'Feature',
+      properties: { key: `empire:${stateId}:${propsOf(start).key}`, id: empireId(owner), gw: null, kind: 'dependency', cs: block.map((i) => propsOf(i).cs).join(' + '), src: propsOf(start).src, owner },
+      geometry: merge(topo, block.map((i) => geoms[i] as Polygon | MultiPolygon)),
+    });
+  });
+  return out;
 }
 
 /** Label point: the centroid of the shape's largest polygon (so islands don't pull it into the sea). */

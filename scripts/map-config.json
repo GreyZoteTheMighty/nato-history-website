@@ -101,7 +101,7 @@
 
   "mapStates": [
     { "id": "1945-allies-axis", "set": "world", "date": "1945-05-07", "note": "Day of Germany's surrender at Reims; CShapes still has Germany as one unit." },
-    { "id": "1948-blocs", "set": "world", "date": "1948-06-24" },
+    { "id": "1948-blocs", "set": "frame", "date": "1948-06-24", "note": "Frame, not world: its cards zoom in on Europe and the North Atlantic, where the world set is too coarse." },
     { "id": "members-1949", "set": "frame", "date": "1949-04-04" },
     { "id": "members-1952", "set": "frame", "date": "1952-02-18" },
     { "id": "members-1955", "set": "frame", "date": "1955-05-14" },
