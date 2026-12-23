@@ -1,67 +1,35 @@
-import { useEffect, useRef, useState } from 'react';
+import { useRef, useState } from 'react';
 import type { StoryLayout } from '../lib/layout';
-import { PAGES } from '../lib/pages';
+import { NEW_ISSUE_URL, PAGES } from '../lib/pages';
 import { t } from '../lib/strings';
 
-/** Where feedback is posted. TODO(open question): choose the form service and set VITE_FEEDBACK_ENDPOINT. */
-const ENDPOINT: string | undefined = import.meta.env.VITE_FEEDBACK_ENDPOINT;
 const MAX = 1000;
-/** Submissions made sooner than this after the box appears are treated as automated. */
-const MIN_MS = 3000;
+/** GitHub refuses links over about 8,000 characters; non-Latin letters take 6 to 9 each once encoded. */
+const MAX_ENCODED = 7500;
 
 interface Props {
   layout: StoryLayout;
-  /** True once the feedback section is on screen: the 3-second clock starts then. */
-  active: boolean;
 }
 
-type Status = 'unsent' | 'sending' | 'sent';
-
 /**
- * The feedback form. Spam protection without a CAPTCHA (brief): a honeypot field hidden
- * from everyone including screen readers, a 3-second minimum, a 1,000-character limit, and
- * the service's own filter and rate limit. Posts with credentials omitted, so no cookies
- * are sent or stored.
+ * The feedback form. It opens GitHub's new-issue page in a new tab with the message filled in;
+ * the visitor reviews and posts it there, signed in to GitHub (which also handles spam). A plain
+ * GET form, so the site needs no server or token. The message stays in the box in case the
+ * visitor has to come back to it.
  */
-export function FeedbackBox({ layout, active }: Props) {
-  const shownAt = useRef<number | null>(null);
-  useEffect(() => {
-    if (active && shownAt.current === null) shownAt.current = Date.now();
-  }, [active]);
+export function FeedbackBox({ layout }: Props) {
   const [message, setMessage] = useState('');
-  const [trap, setTrap] = useState('');
-  const [status, setStatus] = useState<Status>('unsent');
+  const [opened, setOpened] = useState(false);
   const [error, setError] = useState('');
   const errorRef = useRef<HTMLParagraphElement>(null);
 
-  const fail = (msg: string) => {
-    setError(msg);
-    setStatus('unsent');
-    setTimeout(() => errorRef.current?.focus(), 0);
-  };
-
-  const submit = async (e: React.FormEvent) => {
+  const submit = (e: React.FormEvent) => {
+    const problem = !message.trim() ? t('feedback.errEmpty') : message.length > MAX || new URLSearchParams({ body: message }).toString().length > MAX_ENCODED ? t('feedback.errTooLong') : '';
+    setError(problem);
+    setOpened(!problem);
+    if (!problem) return; // the browser opens the issue page
     e.preventDefault();
-    if (trap) { setStatus('sent'); return; } // a bot filled the hidden field: pretend it worked
-    if (!message.trim()) return fail(t('feedback.errEmpty'));
-    if (message.length > MAX) return fail(t('feedback.errTooLong'));
-    if (shownAt.current === null || Date.now() - shownAt.current < MIN_MS) return fail(t('feedback.errTooSoon'));
-    if (!ENDPOINT) return fail(t('feedback.errNotConnected'));
-    setStatus('sending');
-    setError('');
-    try {
-      const res = await fetch(ENDPOINT, {
-        method: 'POST',
-        credentials: 'omit',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({ message }),
-      });
-      if (!res.ok) throw new Error(String(res.status));
-      setStatus('sent');
-      setMessage('');
-    } catch {
-      fail(t('feedback.errFailed'));
-    }
+    setTimeout(() => errorRef.current?.focus(), 0);
   };
 
   const [[x0, y0], [x1, y1]] = layout.slotBox;
@@ -71,37 +39,26 @@ export function FeedbackBox({ layout, active }: Props) {
       <article className={layout.phone ? 'card card--phone' : 'card'} aria-labelledby="feedback-title" data-card="feedback" style={{ width: layout.cardWidth, maxHeight: layout.cardMaxHeight }}>
         <p className="card-year card-year--word">{t('feedback.heading')}</p>
         <h2 id="feedback-title" className="card-title">{t('feedback.title')}</h2>
-        {status === 'sent' ? (
-          <div role="status">
-            <p className="card-summary">{t('feedback.sent')}</p>
-            <button type="button" className="btn-ghost card-more" onClick={() => setStatus('unsent')}>{t('feedback.sendAnother')}</button>
-          </div>
-        ) : (
-          <form onSubmit={submit} noValidate>
-            <p className="card-summary">{t('feedback.intro')}</p>
-            <label htmlFor="fb-message" className="field-label">{t('feedback.message')}</label>
-            <textarea
-              id="fb-message"
-              className="field"
-              rows={4}
-              maxLength={MAX}
-              value={message}
-              aria-describedby="fb-count fb-error"
-              aria-invalid={!!error && !message.trim() ? true : undefined}
-              onChange={(e) => setMessage(e.target.value)}
-            />
-            <p id="fb-count" className="field-hint">{t('feedback.count', { n: message.length.toLocaleString('en') })}</p>
-            {/* Honeypot: hidden from sight, from screen readers and from the tab order. */}
-            <div className="honeypot" aria-hidden="true">
-              <label htmlFor="fb-website">{t('feedback.honeypot')}</label>
-              <input id="fb-website" type="text" tabIndex={-1} autoComplete="off" value={trap} onChange={(e) => setTrap(e.target.value)} />
-            </div>
-            <p id="fb-error" ref={errorRef} tabIndex={-1} className="field-error" role="alert">{error}</p>
-            <button type="submit" className="btn-primary" disabled={status === 'sending'}>
-              {status === 'sending' ? t('feedback.sending') : t('feedback.send')}
-            </button>
-          </form>
-        )}
+        <form action={NEW_ISSUE_URL} method="get" target="_blank" rel="noopener" onSubmit={submit} noValidate>
+          <input type="hidden" name="title" value={t('feedback.issueTitle')} />
+          <p className="card-summary">{t('feedback.intro')}</p>
+          <label htmlFor="fb-message" className="field-label">{t('feedback.message')}</label>
+          <textarea
+            id="fb-message"
+            name="body"
+            className="field"
+            rows={4}
+            maxLength={MAX}
+            value={message}
+            aria-describedby="fb-count fb-error"
+            aria-invalid={!!error && !message.trim() ? true : undefined}
+            onChange={(e) => setMessage(e.target.value)}
+          />
+          <p id="fb-count" className="field-hint">{t('feedback.count', { n: message.length.toLocaleString('en') })}</p>
+          <p id="fb-error" ref={errorRef} tabIndex={-1} className="field-error" role="alert">{error}</p>
+          <button type="submit" className="btn-primary">{t('feedback.send')}</button>
+          <p role="status" className="field-status">{opened ? t('feedback.opened') : ''}</p>
+        </form>
         <p className="card-note">
           {t('feedback.after')}{' '}
           <a href={PAGES.glossary}>{t('nav.glossary')}</a>

@@ -1,6 +1,6 @@
 // Screenshots of the brief's twelve design screens (Part 1: Claude Design), at desktop and phone
-// sizes, for the side-by-side check against the design. Builds the site with a same-origin test
-// feedback endpoint (intercepted, so nothing is sent anywhere), then restores the normal build.
+// sizes, for the side-by-side check against the design. Builds the site
+// first. Requests to GitHub are intercepted, so the feedback form's issue page is never loaded.
 // Output: docs/screens/<screen>-<size>.png
 import { execSync } from 'node:child_process';
 import { mkdirSync, readFileSync } from 'node:fs';
@@ -13,9 +13,8 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const out = join(root, 'docs', 'screens');
 mkdirSync(out, { recursive: true });
 const cards = JSON.parse(readFileSync(join(root, 'src', 'data', 'cards.json'), 'utf8'));
-const TEST_ENDPOINT = '/__feedback-test';
 
-execSync('npx vite build', { cwd: root, stdio: 'ignore', env: { ...process.env, VITE_FEEDBACK_ENDPOINT: TEST_ENDPOINT } });
+execSync('npx vite build', { cwd: root, stdio: 'ignore' });
 const server = await preview({ root, logLevel: 'silent', preview: { port: 4188, strictPort: false } });
 const base = server.resolvedUrls.local[0];
 let browser;
@@ -24,14 +23,13 @@ for (const channel of ['msedge', 'chrome']) {
 }
 if (!browser) throw new Error('Could not start Microsoft Edge or Google Chrome.');
 
-const posted = [];
+const opened = [];
 async function shoot(size, label) {
   const ctx = await browser.newContext({ viewport: size, reducedMotion: 'reduce', deviceScaleFactor: 1 });
   const page = await ctx.newPage();
-  await page.route('**' + TEST_ENDPOINT, async (route) => {
-    const req = route.request();
-    posted.push({ cookie: req.headers()['cookie'] ?? null, body: req.postData() });
-    await route.fulfill({ status: 200, contentType: 'application/json', body: '{"ok":true}' });
+  await ctx.route('https://github.com/**', async (route) => {
+    opened.push(route.request().url());
+    await route.fulfill({ status: 200, contentType: 'text/html', body: '<title>GitHub</title>' });
   });
   await page.goto(base);
   await page.waitForSelector('.start-title');
@@ -77,10 +75,10 @@ async function shoot(size, label) {
   await page.keyboard.press('Escape');
   await go('feedback', 0, null);
   await snap('11a-feedback-unsent');
-  await page.waitForTimeout(3100);
   await page.fill('#fb-message', 'Screenshot test: the 1952 card reads well.');
   await page.locator('[data-card="feedback"] button[type=submit]').click();
-  await page.waitForSelector('[data-card="feedback"] [role=status]');
+  await page.waitForSelector('[data-card="feedback"] [role=status]:not(:empty)');
+  await page.waitForTimeout(500);
   await snap('11b-feedback-sent');
   for (const p of ['text', 'glossary', 'bibliography']) {
     await page.goto(base + p + '.html');
@@ -91,12 +89,9 @@ async function shoot(size, label) {
 }
 
 try {
-  await shoot({ width: 1440, height: 900 }, 'desktop');
-  await shoot({ width: 390, height: 844 }, 'phone');
+  await Promise.all([shoot({ width: 1440, height: 900 }, 'desktop'), shoot({ width: 390, height: 844 }, 'phone')]);
 } finally {
   await browser.close();
   await server.close();
-  execSync('npx vite build', { cwd: root, stdio: 'ignore' });
 }
-console.log(`screenshots: written to docs/screens; feedback posts intercepted: ${posted.length}, any with a cookie header: ${posted.some((p) => p.cookie)}`);
-console.log(posted[0]?.body ?? '');
+console.log(`screenshots: written to docs/screens; issue pages opened: ${opened.length}\n  ${opened.join('\n  ')}`);

@@ -33,7 +33,7 @@ design-token artboard and copy.
 | 8 | Countries seeking to join | `08-*` | None. |
 | 9 | Closing summary | `09-*` | None. |
 | 10 | Waves map: wave colours, legend highlight, country card | `10a-*`, `10b-*` | Added zoom and move buttons (brief: visitors explore freely, and nothing needs dragging). On an equal-area map North America dwarfs Europe, where most waves are; the zoom buttons are the remedy. |
-| 11 | Feedback, unsent and sent | `11a-*`, `11b-*` | The sent state was produced with a test endpoint; the real form service is still to be chosen. |
+| 11 | Feedback, unsent and sent | `11a-*`, `11b-*` | The form now opens a prefilled GitHub issue, so the second state says GitHub opened in a new tab. |
 | 12 | Glossary, Bibliography, Text version | `12-*` | None. |
 
 ## Deliberate departures from the design, across the site

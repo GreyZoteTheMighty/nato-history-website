@@ -389,7 +389,7 @@ export function StoryScroller({ cards }: Props) {
         <section className="story-section" aria-labelledby="feedback-title" style={{ height: h }}>
           <div className="story-snap" style={{ top: 0, height: h }} />
           <div className="story-stage" style={{ height: h }}>
-            <FeedbackBox layout={pos.card === FEEDBACK ? endLayout : storyLayout(w, h, WAVES_FOCUS.slot)} active={pos.card === FEEDBACK} />
+            <FeedbackBox layout={pos.card === FEEDBACK ? endLayout : storyLayout(w, h, WAVES_FOCUS.slot)} />
           </div>
         </section>
       </main>

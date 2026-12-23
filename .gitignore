@@ -4,4 +4,3 @@ data-raw/
 *.log
 .env
 .env.*
-!.env.example

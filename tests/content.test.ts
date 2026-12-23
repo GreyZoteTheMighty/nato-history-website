@@ -4,8 +4,6 @@
 // A source id written "TODO:<what is missing>" marks a claim whose source is still to be
 // found (brief: "leave a clearly marked TODO wherever content is missing"). It passes in
 // development and fails when LAUNCH=1, so nothing unsourced ships.
-import { join } from 'node:path';
-import { loadEnv } from 'vite';
 import { describe, expect, it } from 'vitest';
 import cards from '../src/data/cards.json';
 import countries from '../src/data/countries.json';
@@ -154,14 +152,5 @@ describe('countries.json and waves.json', () => {
     const todos = allTodos();
     if (todos.length) console.warn(`${todos.length} TODO markers:\n  ` + todos.join('\n  '));
     if (LAUNCH) expect(todos, todos.join('\n')).toEqual([]);
-  });
-});
-
-describe('launch settings', () => {
-  it(LAUNCH ? 'the feedback form has an endpoint (launch)' : 'reports a missing feedback endpoint (fails only when LAUNCH=1)', () => {
-    // What `vite build` sees: .env files for production mode, then the environment.
-    const url = loadEnv('production', join(__dirname, '..'), 'VITE_').VITE_FEEDBACK_ENDPOINT ?? '';
-    if (!url) console.warn('VITE_FEEDBACK_ENDPOINT is not set: the feedback form cannot send (see .env.example).');
-    if (LAUNCH) expect(url, 'VITE_FEEDBACK_ENDPOINT must be an https URL').toMatch(/^https:\/\/\S+$/);
   });
 });

@@ -16,11 +16,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 | `npx vitest run tests/noOverlap.test.ts` | One test file; add `-t "<name>"` for one test |
 | `npm run build` | `check`, `vite build`, then `a11y` against `dist/` |
 | `npm run a11y` | axe + target size + reflow + keyboard pass on the built site in headless Edge/Chrome (needs `dist/`). `node scripts/a11y-check.mjs --quick` = desktop only |
-| `npm run screenshots` | Rebuilds with a fake feedback endpoint and writes `docs/screens/*.png` |
+| `npm run screenshots` | Rebuilds the site and writes `docs/screens/*.png` |
 | `npm run data:fetch` / `data:build` / `data:check` | Download raw datasets (SHA-256 pinned) → build `public/maps/*.topo.json` → map invariants |
 | `npm run factcheck:extract` | Regenerate `factcheck/claims.json` from content |
 
-Launch gate (PowerShell): `$env:LAUNCH='1'; npm test`. It fails on any unconfirmed fact-check claim, any `TODO:` source id or country `note` starting with `TODO`, or an unset `VITE_FEEDBACK_ENDPOINT` (see `.env.example`).
+Launch gate (PowerShell): `$env:LAUNCH='1'; npm test`. It fails on any unconfirmed fact-check claim and any `TODO:` source id or country `note` starting with `TODO`. The feedback form opens a prefilled GitHub issue (`NEW_ISSUE_URL` in `src/lib/pages.ts`).
 
 Headless Edge via `scripts/a11y-check.mjs` / `scripts/screenshots.mjs` is the reliable way to verify rendering: the desktop app's browser pane is often hidden, so screenshots crop, `requestAnimationFrame` does not run and focus events do not fire there.
 
