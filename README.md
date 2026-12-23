@@ -1,13 +1,8 @@
 # Alliance Lines
 
-A neutral, scroll-driven map explainer of NATO's founding and enlargement, built from
-`NATO Expansion Explainer — Website Brief` (content, data, rules and behaviour) and the Claude
-Design handoff bundle (visual style). Vite, React and TypeScript; static files for GitHub Pages.
+A scroll-driven map explainer of NATO's founding and enlargement. Vite, React and TypeScript; static files for GitHub Pages.
 
 **Live site:** https://greyzotethemighty.github.io/nato-history-website/
-
-The site is public, but its fact-check is not finished: some claims still lack a source or a
-re-check, and the feedback form is not connected yet (see [Before launch](#before-launch)).
 
 ## Run it locally
 
