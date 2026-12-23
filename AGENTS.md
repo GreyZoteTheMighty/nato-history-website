@@ -4,7 +4,7 @@ This file provides guidance to Codex (claude.ai/code) when working with code in 
 
 ## What this is
 
-"Alliance Lines": a neutral, scroll-driven map explainer of NATO's founding and enlargement. Vite + React 18 + TypeScript, built to static files (`dist/`) for GitHub Pages. It is built from an external brief (`NATO Expansion Explainer — Website Brief`) and a Codex Design bundle; the brief's rules (neutral wording, recognised borders, text limits, allowed sources, WCAG 2.2 AA) are enforced by tests. `README.md` has the build-progress list, launch gate status and design decisions: read it before starting work.
+"Alliance Lines": a neutral, scroll-driven map explainer of NATO's founding and enlargement. Vite + React 18 + TypeScript, built to static files (`dist/`) for GitHub Pages. It is built from an external brief (`NATO Expansion Explainer — Website Brief`) and a Codex Design bundle; the brief's rules (neutral wording, recognised borders, text limits, allowed sources, WCAG 2.2 AA) are enforced by tests. `README.md` only describes the site for visitors; the build-progress list, launch gate status and design decisions are in its earlier version (`git show 9f72bbb:README.md`): read that before starting work.
 
 ## Commands
 
