@@ -6,6 +6,19 @@ Design handoff bundle (visual style). Vite, React and TypeScript; static files f
 
 **Live site:** https://greyzotethemighty.github.io/nato-history-website/
 
+The site is public, but its fact-check is not finished: some claims still lack a source or a
+re-check, and the feedback form is not connected yet (see [Before launch](#before-launch)).
+
+## Run it locally
+
+Needs Node.js 24 (the version the deploy uses). The built map files are in the repository, so
+`data:fetch` and `data:build` are only needed to rebuild them.
+
+```
+npm ci
+npm run dev
+```
+
 ## Publishing
 
 Every push to `main` runs `.github/workflows/deploy.yml`: `npm run build` (all checks, the build and
@@ -113,8 +126,8 @@ Following the brief's build order (Part 2 → Build order).
   highlight a wave on hover, focus or tap and dim the rest; zoom and move buttons (nothing needs
   dragging); a full member list. Timeline mode: "Show members in a chosen year" makes a timeline
   dot redraw the map for that card's date and borders; "Jump back into the story" jumps.
-- Feedback box: one message field (no email address is asked for), visible labels, clear errors, a honeypot hidden from screen readers and the tab
-  order, a 3-second minimum, a 1,000-character limit. It posts to `VITE_FEEDBACK_ENDPOINT` with
+- Feedback box: one message field (no email address is asked for), visible labels, clear errors,
+  a honeypot hidden from screen readers and the tab order, a 3-second minimum, a 1,000-character limit. It posts to `VITE_FEEDBACK_ENDPOINT` with
   credentials omitted (no cookies). TODO(open question): choose the form service and set the
   endpoint (see `.env.example`); until then the form says it is not connected, and
   `LAUNCH=1 npm test` fails.
@@ -131,9 +144,9 @@ Following the brief's build order (Part 2 → Build order).
 `LAUNCH=1 npm test` is the launch gate. It fails until:
 - every claim in `factcheck/claims.json` is confirmed (237 claims; checked 28–29 November 2026:
   202 confirmed, 7 wrong, 28 unsupported. The 7 wrong ones are now corrected and await a
-  re-check. After the 17 December 2026 review fixes the ledger has 242 claims: 198 confirmed,
-  16 unchecked (the 7, plus the new and changed 1945, 1948 and France 1966 text), 28 unsupported),
-- no `TODO:` source ids remain (71 references to 48 distinct missing sources across cards,
+  re-check. After the 17 December 2026 review fixes the ledger has 241 claims: 196 confirmed,
+  17 unchecked (the 7, plus the new and changed 1945, 1948 and France 1966 text), 28 unsupported),
+- no `TODO:` source ids remain (70 references to 48 distinct missing sources across cards,
   countries and the glossary),
 - `VITE_FEEDBACK_ENDPOINT` is set (form service still to choose).
 
@@ -161,7 +174,7 @@ NVDA passes.
 
 - Card text comes from the Claude Design prototype's drafts, mapped to the brief's data model.
   Contested blocks were added for every row of the brief's dispute table.
-- 44 source references across the cards are `TODO:` markers (37 distinct sources still to find,
+- 43 source references across the cards are `TODO:` markers (37 distinct sources still to find,
   such as the Warsaw Treaty text, the summit declarations and Kremlin transcripts).
   `LAUNCH=1 npm test` fails until they are replaced with real entries in `sources.json`.
 - Seeking-to-join and summary cards are dated 2026-11-27 as a stand-in for the launch date.
