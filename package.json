@@ -1,0 +1,42 @@
+{
+  "name": "alliance-lines",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Alliance Lines: a neutral, scroll-driven map explainer of NATO's founding and enlargement.",
+  "scripts": {
+    "data:fetch": "node scripts/fetch-data.mjs",
+    "data:build": "node scripts/build-map.mjs",
+    "data:check": "node scripts/check-map.mjs",
+    "dev": "vite",
+    "typecheck": "tsc -p tsconfig.json",
+    "build": "npm run check && vite build && npm run a11y",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "check": "npm run data:check && npm run typecheck && npm run test",
+    "factcheck:extract": "node scripts/extract-claims.mjs",
+    "a11y": "node scripts/a11y-check.mjs",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "topojson-client": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/d3-geo": "^3.1.1",
+    "@types/geojson": "^7946.0.16",
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@types/topojson-client": "^3.1.5",
+    "@types/topojson-specification": "^1.0.5",
+    "@vitejs/plugin-react": "^6.3.0",
+    "axe-core": "^4.14.1",
+    "mapshaper": "^0.8.13",
+    "playwright-core": "^1.65.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}

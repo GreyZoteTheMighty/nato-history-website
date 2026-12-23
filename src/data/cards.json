@@ -1,0 +1,1484 @@
+[
+  {
+    "id": "intro-1945",
+    "kind": "intro",
+    "date": "1945-05-07",
+    "heading": "1945",
+    "title": "The war in Europe ends",
+    "summary": "In May 1945 the Second World War ended in Europe with Germany’s surrender; Japan surrendered in September. The victorious Allies included the United States, the United Kingdom and the Soviet Union. Germany and Austria were divided into occupation zones. Within a few years the wartime partnership between the Soviet Union and the Western Allies had broken down.",
+    "countryIds": [
+      "usa",
+      "gbr",
+      "sun",
+      "fra",
+      "deu",
+      "jpn"
+    ],
+    "focus": [
+      "usa",
+      "gbr",
+      "sun",
+      "deu",
+      "jpn",
+      "aus"
+    ],
+    "slot": "left",
+    "mapState": "1945-allies-axis",
+    "map": {
+      "groups": [
+        {
+          "label": "Allies: at war with Germany or Japan by May 1945",
+          "fill": "allies",
+          "ids": [
+            "usa",
+            "gbr",
+            "sun",
+            "fra",
+            "chn",
+            "can",
+            "aus",
+            "nzl",
+            "zaf",
+            "bra",
+            "mex",
+            "bel",
+            "nld",
+            "lux",
+            "nor",
+            "pol",
+            "csk",
+            "yug",
+            "grc",
+            "tur",
+            "irn",
+            "irq",
+            "egy",
+            "sau",
+            "syr",
+            "lbn",
+            "eth",
+            "lbr",
+            "col",
+            "ven",
+            "ecu",
+            "per",
+            "bol",
+            "pry",
+            "chl",
+            "arg",
+            "ury",
+            "gtm",
+            "hnd",
+            "slv",
+            "nic",
+            "cri",
+            "pan",
+            "cub",
+            "hti",
+            "dom"
+          ]
+        },
+        {
+          "label": "Axis and its wartime partners, including those with armistices by 1945",
+          "fill": "axis",
+          "ids": [
+            "deu",
+            "jpn",
+            "tha",
+            "ita",
+            "hun",
+            "rou",
+            "bgr",
+            "fin"
+          ]
+        }
+      ],
+      "note": "Simplified: borders at the end of the war. Colonies and other dependencies share the colour of the country that legally ruled them, even where another power occupied them in 1945."
+    },
+    "sourceIds": [
+      "cshapes",
+      "TODO:ww2-end",
+      "TODO:allied-belligerents-1945"
+    ]
+  },
+  {
+    "id": "intro-blocs",
+    "kind": "intro",
+    "date": "1948-06-24",
+    "heading": "1945–48",
+    "title": "Europe divides",
+    "summary": "Between 1945 and 1948, communist governments backed by the Soviet Union took power across Central and Eastern Europe. Winston Churchill’s phrase for the divide, the Iron Curtain, stuck. In June 1948 the Soviet Union cut road, rail and canal links to West Berlin; the Western Allies supplied the city by air until the blockade ended in May 1949.",
+    "countryIds": [
+      "sun",
+      "pol",
+      "csk",
+      "hun",
+      "rou",
+      "bgr",
+      "alb",
+      "ddr",
+      "usa",
+      "gbr",
+      "fra"
+    ],
+    "focus": [
+      "fra",
+      "gbr",
+      "pol",
+      "rou",
+      "bgr",
+      "ddr"
+    ],
+    "slot": "left",
+    "mapState": "1948-blocs",
+    "map": {
+      "groups": [
+        {
+          "label": "Western Allies with sectors in Berlin: the United States, the United Kingdom and France",
+          "fill": "allies",
+          "ids": [
+            "usa",
+            "gbr",
+            "fra"
+          ]
+        },
+        {
+          "label": "Soviet bloc",
+          "fill": "bloc",
+          "ids": [
+            "sun",
+            "pol",
+            "csk",
+            "hun",
+            "rou",
+            "bgr",
+            "alb",
+            "ddr"
+          ]
+        }
+      ],
+      "line": {
+        "label": "Dashed line: the edge of the Soviet bloc in Europe, often called the Iron Curtain",
+        "between": [
+          "ddr",
+          "csk",
+          "hun",
+          "rou",
+          "bgr",
+          "alb"
+        ],
+        "and": [
+          "deu",
+          "aut",
+          "yug",
+          "grc",
+          "tur"
+        ]
+      },
+      "markers": [
+        {
+          "name": "Berlin",
+          "lon": 13.4,
+          "lat": 52.52
+        }
+      ],
+      "note": "Yugoslavia, communist but outside Soviet control after its split with Moscow in June 1948, is not shaded."
+    },
+    "sourceIds": [
+      "cshapes",
+      "TODO:berlin-blockade",
+      "TODO:iron-curtain-speech-1946",
+      "TODO:tito-stalin-split"
+    ]
+  },
+  {
+    "id": "intro-treaty",
+    "kind": "intro",
+    "date": "1948-06-24",
+    "heading": "1948–49",
+    "title": "A North Atlantic treaty takes shape",
+    "summary": "In March 1948 Belgium, France, Luxembourg, the Netherlands and the United Kingdom signed the Brussels Treaty, a pact for mutual defence. Talks with the United States and Canada followed in Washington through 1948 and early 1949, widening the plan into a North Atlantic treaty.",
+    "countryIds": [
+      "bel",
+      "fra",
+      "lux",
+      "nld",
+      "gbr",
+      "usa",
+      "can"
+    ],
+    "focus": [
+      "usa",
+      "can",
+      "gbr",
+      "fra"
+    ],
+    "slot": "right",
+    "mapState": "1948-blocs",
+    "map": {
+      "groups": [
+        {
+          "label": "Countries in the treaty talks",
+          "fill": "member",
+          "ids": [
+            "bel",
+            "fra",
+            "lux",
+            "nld",
+            "gbr",
+            "usa",
+            "can"
+          ]
+        },
+        {
+          "label": "Soviet bloc",
+          "fill": "bloc",
+          "ids": [
+            "sun",
+            "pol",
+            "csk",
+            "hun",
+            "rou",
+            "bgr",
+            "alb",
+            "ddr"
+          ]
+        }
+      ]
+    },
+    "sourceIds": [
+      "TODO:brussels-treaty"
+    ]
+  },
+  {
+    "id": "founding",
+    "kind": "wave",
+    "date": "1949-04-04",
+    "title": "Twelve countries sign the North Atlantic Treaty",
+    "summary": "On 4 April 1949, twelve countries signed the North Atlantic Treaty in Washington, D.C., agreeing to treat an armed attack on one as an attack on all.",
+    "countryIds": [
+      "usa",
+      "can",
+      "gbr",
+      "fra",
+      "bel",
+      "nld",
+      "lux",
+      "dnk",
+      "nor",
+      "isl",
+      "ita",
+      "prt"
+    ],
+    "focus": [
+      "hostCity",
+      "gbr",
+      "fra",
+      "bel",
+      "nld",
+      "lux",
+      "dnk",
+      "nor",
+      "isl",
+      "ita",
+      "prt"
+    ],
+    "hostCity": {
+      "name": "Washington, D.C.",
+      "lon": -77.04,
+      "lat": 38.9
+    },
+    "slot": "right",
+    "mapState": "members-1949",
+    "sourceIds": [
+      "TODO:north-atlantic-treaty"
+    ]
+  },
+  {
+    "id": "article-5",
+    "kind": "explainer",
+    "date": "1949-04-04",
+    "heading": "Article 5",
+    "title": "An attack on one, an attack on all",
+    "summary": "Article 5 of the North Atlantic Treaty says an armed attack against one or more members in Europe or North America shall be considered an attack against them all. Each member then takes the action it deems necessary, which can include armed force, to restore and maintain security. Article 5 has been invoked once: after the attacks on the United States on 11 September 2001.",
+    "countryIds": [],
+    "focus": [
+      "usa",
+      "can",
+      "gbr",
+      "fra",
+      "bel",
+      "nld",
+      "lux",
+      "dnk",
+      "nor",
+      "isl",
+      "ita",
+      "prt"
+    ],
+    "slot": "right",
+    "mapState": "members-1949",
+    "sourceIds": [
+      "TODO:north-atlantic-treaty"
+    ]
+  },
+  {
+    "id": "joining",
+    "kind": "explainer",
+    "date": "1949-04-04",
+    "heading": "Article 10",
+    "title": "How a country joins",
+    "summary": "Under Article 10, members may by unanimous agreement invite another European state that can further the treaty’s principles and contribute to North Atlantic security. Members then sign an accession protocol, which every member must ratify under its own procedures, before the new member deposits its instrument of accession in Washington. Since 1999 many candidates have first followed a Membership Action Plan.",
+    "countryIds": [],
+    "focus": [
+      "usa",
+      "can",
+      "gbr",
+      "fra",
+      "bel",
+      "nld",
+      "lux",
+      "dnk",
+      "nor",
+      "isl",
+      "ita",
+      "prt"
+    ],
+    "slot": "right",
+    "mapState": "members-1949",
+    "sourceIds": [
+      "nato-enlargement",
+      "nato-map"
+    ]
+  },
+  {
+    "id": "w1952",
+    "kind": "wave",
+    "date": "1952-02-18",
+    "title": "Greece and Turkey join",
+    "summary": "Greece and Turkey became members on 18 February 1952, the alliance’s first enlargement, extending it to the eastern Mediterranean.",
+    "context": "Cold War context: both had sent troops to fight in the Korean War (1950–53).",
+    "countryIds": [
+      "grc",
+      "tur"
+    ],
+    "focus": [
+      "grc",
+      "tur"
+    ],
+    "slot": "left",
+    "mapState": "members-1952",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "w1955",
+    "kind": "wave",
+    "date": "1955-05-06",
+    "title": "West Germany joins",
+    "summary": "The Federal Republic of Germany joined on 6 May 1955, the day after the Paris Agreements ended the Allied occupation of West Germany and allowed it to rearm.",
+    "countryIds": [
+      "deu"
+    ],
+    "focus": [
+      "deu"
+    ],
+    "slot": "left",
+    "mapState": "members-1955",
+    "body": "West Germany was founded in 1949 from the American, British and French occupation zones. Whether it should rearm was debated through the early 1950s. A plan for a European Defence Community, a joint European army that would include German units, failed when the French National Assembly declined to ratify it in August 1954. The Western powers then agreed the London and Paris arrangements of autumn 1954: West Germany would regain sovereignty, join the Western European Union and NATO, and accept limits on its armaments, including a pledge not to manufacture nuclear, biological or chemical weapons. The Paris Agreements entered into force on 5 May 1955, and West Germany joined NATO the next day. East Germany stayed outside NATO until German reunification in 1990.",
+    "keyDates": [
+      {
+        "date": "1949-05-23",
+        "text": "The Federal Republic of Germany is founded"
+      },
+      {
+        "date": "1954-08-30",
+        "text": "French National Assembly sets aside the European Defence Community treaty"
+      },
+      {
+        "date": "1954-10-23",
+        "text": "Paris Agreements signed"
+      },
+      {
+        "date": "1955-05-05",
+        "text": "Paris Agreements enter into force; occupation ends"
+      },
+      {
+        "date": "1955-05-06",
+        "text": "West Germany joins NATO"
+      }
+    ],
+    "sourceIds": [
+      "nato-enlargement",
+      "TODO:paris-agreements-1954"
+    ]
+  },
+  {
+    "id": "warsaw-pact",
+    "kind": "event",
+    "date": "1955-05-14",
+    "title": "The Warsaw Pact is formed",
+    "summary": "On 14 May 1955 the Soviet Union and seven Central and Eastern European states signed the Warsaw Pact, a military alliance under a joint command led by a Soviet officer.",
+    "countryIds": [
+      "sun",
+      "alb",
+      "bgr",
+      "csk",
+      "ddr",
+      "hun",
+      "pol",
+      "rou"
+    ],
+    "focus": [
+      "ddr",
+      "pol",
+      "csk",
+      "hun",
+      "rou",
+      "bgr",
+      "alb"
+    ],
+    "slot": "left",
+    "mapState": "members-1955",
+    "body": "The Treaty of Friendship, Cooperation and Mutual Assistance was signed in Warsaw eight days after West Germany joined NATO. Its eight members pledged to defend one another and placed their armed forces under a joint command headed by a Soviet officer. Force was used against its own members twice: by Soviet troops in Hungary in 1956, after Hungary's government announced it would leave the pact, and by Soviet-led Warsaw Pact forces in Czechoslovakia in 1968. Albania stopped taking part in the early 1960s and formally withdrew in 1968. The pact was dissolved in 1991.",
+    "contested": [
+      {
+        "label": "Soviet officials said",
+        "text": "the pact was a defensive response to West Germany's rearmament and entry into NATO.",
+        "sourceIds": [
+          "TODO:soviet-statement-1955"
+        ]
+      },
+      {
+        "label": "Western governments said",
+        "text": "the pact formalised military control that the Soviet Union already exercised over its neighbours.",
+        "sourceIds": [
+          "TODO:western-statement-1955"
+        ]
+      }
+    ],
+    "keyDates": [
+      {
+        "date": "1955-05-14",
+        "text": "Warsaw Pact signed"
+      },
+      {
+        "date": "1956-11",
+        "text": "Soviet forces suppress the Hungarian uprising"
+      },
+      {
+        "date": "1968-08",
+        "text": "Warsaw Pact forces invade Czechoslovakia"
+      },
+      {
+        "date": "1968-09",
+        "text": "Albania formally withdraws"
+      },
+      {
+        "date": "1991-07-01",
+        "text": "The pact is dissolved"
+      }
+    ],
+    "sourceIds": [
+      "TODO:warsaw-treaty"
+    ]
+  },
+  {
+    "id": "france-1966",
+    "kind": "structure",
+    "date": "1966-07-01",
+    "title": "France leaves the integrated military command",
+    "summary": "On 1 July 1966 France left NATO’s integrated military command, though not the alliance. President Charles de Gaulle said France must regain full control of its own forces and territory.",
+    "countryIds": [
+      "fra",
+      "bel"
+    ],
+    "focus": [
+      "fra",
+      "bel"
+    ],
+    "slot": "left",
+    "mapState": "members-1966",
+    "body": "De Gaulle argued that the integrated command, headed by an American Supreme Allied Commander, left France without full control of its own defence. In September 1958 he proposed that the United States, the United Kingdom and France jointly direct the alliance’s global strategy; the proposal was not taken up. France withdrew its Mediterranean fleet from NATO command in 1959 and tested its first nuclear weapon in 1960, building a nuclear force under national control. In a letter of 7 March 1966 to President Lyndon B. Johnson, de Gaulle announced that France would leave the integrated command, and asked for allied forces and headquarters to leave French soil. France stayed in the North Atlantic Council. Supreme Headquarters Allied Powers Europe moved to Casteau, near Mons in Belgium, in 1967, and NATO’s political headquarters moved from Paris to Brussels the same year.",
+    "keyDates": [
+      {
+        "date": "1958-09",
+        "text": "De Gaulle proposes a US–UK–French directorate for the alliance"
+      },
+      {
+        "date": "1959-03",
+        "text": "France withdraws its Mediterranean fleet from NATO command"
+      },
+      {
+        "date": "1960-02-13",
+        "text": "France tests its first nuclear weapon"
+      },
+      {
+        "date": "1966-03-07",
+        "text": "De Gaulle’s letter to President Johnson"
+      },
+      {
+        "date": "1967-03-31",
+        "text": "Allied military headquarters opens at Casteau, Belgium"
+      }
+    ],
+    "sourceIds": [
+      "TODO:france-1966"
+    ]
+  },
+  {
+    "id": "greece-1974",
+    "kind": "structure",
+    "date": "1974-08-14",
+    "title": "Greece leaves the integrated military command",
+    "summary": "In August 1974, after Turkish military operations in Cyprus, Greece withdrew its forces from NATO’s integrated military command while staying a member.",
+    "countryIds": [
+      "grc",
+      "tur",
+      "cyp"
+    ],
+    "focus": [
+      "grc",
+      "tur",
+      "cyp"
+    ],
+    "slot": "left",
+    "mapState": "members-1974",
+    "sourceIds": [
+      "TODO:greece-1974"
+    ]
+  },
+  {
+    "id": "greece-1980",
+    "kind": "structure",
+    "date": "1980-10-20",
+    "title": "Greece returns to the integrated military command",
+    "summary": "Greece rejoined NATO’s integrated military command in October 1980, after an agreement negotiated with the alliance’s military authorities.",
+    "countryIds": [
+      "grc"
+    ],
+    "focus": [
+      "grc"
+    ],
+    "slot": "left",
+    "mapState": "members-1980",
+    "sourceIds": [
+      "TODO:greece-1980"
+    ]
+  },
+  {
+    "id": "w1982",
+    "kind": "wave",
+    "date": "1982-05-30",
+    "title": "Spain joins",
+    "summary": "Spain joined on 30 May 1982. A 1986 referendum approved staying in the alliance on conditions that included remaining outside its integrated military command.",
+    "countryIds": [
+      "esp"
+    ],
+    "focus": [
+      "esp"
+    ],
+    "slot": "right",
+    "mapState": "members-1982",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "reunification",
+    "kind": "structure",
+    "date": "1990-10-03",
+    "title": "German reunification brings former East Germany into NATO",
+    "summary": "When Germany reunified on 3 October 1990, the former East Germany became part of NATO’s area, under treaty limits on foreign forces stationed there.",
+    "countryIds": [
+      "deu"
+    ],
+    "focus": [
+      "deu"
+    ],
+    "slot": "left",
+    "mapState": "members-1990",
+    "contested": [
+      {
+        "label": "Russian officials have said",
+        "text": "Western leaders assured Mikhail Gorbachev in 1990 that NATO would not expand eastward, and that later enlargement broke those assurances.",
+        "sourceIds": [
+          "putin-munich-2007"
+        ]
+      },
+      {
+        "label": "NATO says",
+        "text": "no such promise was ever made: the 1990 talks concerned a united Germany, and no agreement limited which countries could later join.",
+        "sourceIds": [
+          "nato-record"
+        ]
+      },
+      {
+        "label": "Historians disagree on",
+        "text": "what the spoken assurances of 1990 meant. Declassified records show Western leaders discussed not moving NATO east; Shifrinson and Kramer reach different conclusions about whether this amounted to a commitment.",
+        "sourceIds": [
+          "nsa-gorbachev",
+          "shifrinson-2016",
+          "kramer-shifrinson-2017"
+        ]
+      }
+    ],
+    "sourceIds": [
+      "nsa-gorbachev",
+      "TODO:two-plus-four"
+    ]
+  },
+  {
+    "id": "wp-dissolved",
+    "kind": "event",
+    "date": "1991-07-01",
+    "title": "The Warsaw Pact is dissolved",
+    "summary": "Members formally dissolved the Warsaw Pact in Prague on 1 July 1991, months after its military structures had been disbanded.",
+    "countryIds": [
+      "sun",
+      "bgr",
+      "csk",
+      "hun",
+      "pol",
+      "rou"
+    ],
+    "focus": [
+      "pol",
+      "csk",
+      "hun",
+      "rou",
+      "bgr"
+    ],
+    "slot": "left",
+    "mapState": "members-1991-07",
+    "sourceIds": [
+      "TODO:prague-protocol"
+    ]
+  },
+  {
+    "id": "ussr-dissolved",
+    "kind": "event",
+    "date": "1991-12-26",
+    "title": "The Soviet Union is dissolved",
+    "summary": "The Soviet Union dissolved in December 1991. Its fifteen republics became independent states, and Russia took over the Soviet seat on the UN Security Council.",
+    "countryIds": [
+      "rus",
+      "ukr",
+      "blr",
+      "est",
+      "lva",
+      "ltu",
+      "mda",
+      "geo"
+    ],
+    "focus": [
+      "ukr",
+      "blr",
+      "est",
+      "lva",
+      "ltu",
+      "mda",
+      "geo"
+    ],
+    "slot": "left",
+    "mapState": "members-1991-12",
+    "sourceIds": [
+      "TODO:ussr-dissolution"
+    ]
+  },
+  {
+    "id": "madrid-1997",
+    "kind": "summit",
+    "date": "1997-07-08",
+    "title": "Madrid Summit invites three former Warsaw Pact states",
+    "summary": "At the Madrid Summit on 8 July 1997, NATO leaders invited the Czech Republic, Hungary and Poland to begin accession talks: the first invitations to former Warsaw Pact members.",
+    "countryIds": [
+      "esp",
+      "cze",
+      "hun",
+      "pol"
+    ],
+    "focus": [
+      "cze",
+      "hun",
+      "pol"
+    ],
+    "steps": [
+      [
+        "hostCity"
+      ],
+      [
+        "cze",
+        "hun",
+        "pol"
+      ]
+    ],
+    "hostCity": {
+      "name": "Madrid",
+      "lon": -3.7,
+      "lat": 40.42
+    },
+    "slot": "right",
+    "mapState": "members-1997",
+    "body": "The invitations followed several years of debate among the Allies. In January 1994 NATO launched the Partnership for Peace, and its 1995 Study on NATO Enlargement set out why and how the alliance might take in new members. In May 1997, two months before Madrid, NATO and Russia signed the Founding Act on Mutual Relations, Cooperation and Security, which created a NATO-Russia Permanent Joint Council. At Madrid, leaders invited three countries, said the alliance remained open to others, and noted progress in Romania and Slovenia in particular.",
+    "contested": [
+      {
+        "label": "Allied governments said",
+        "text": "enlargement answered requests from sovereign democracies, which had the right to choose their own alliances, and would extend stability to Central and Eastern Europe.",
+        "sourceIds": [
+          "nato-study-1995"
+        ]
+      },
+      {
+        "label": "Russian officials said",
+        "text": "moving NATO closer to Russia's borders would create new dividing lines in Europe and threaten Russian security.",
+        "sourceIds": [
+          "TODO:russian-statement-1997"
+        ]
+      },
+      {
+        "label": "Historians disagree on",
+        "text": "how far Western leaders weighed Russian objections; Sarotte traces the debate inside the Clinton administration from 1993 to 1995.",
+        "sourceIds": [
+          "sarotte-2019"
+        ]
+      }
+    ],
+    "keyDates": [
+      {
+        "date": "1994-01",
+        "text": "Partnership for Peace launched"
+      },
+      {
+        "date": "1995-09",
+        "text": "Study on NATO Enlargement published"
+      },
+      {
+        "date": "1997-05-27",
+        "text": "NATO-Russia Founding Act signed in Paris"
+      },
+      {
+        "date": "1997-07-08",
+        "text": "Madrid Summit invitations"
+      },
+      {
+        "date": "1999-03-12",
+        "text": "The three countries join"
+      }
+    ],
+    "sourceIds": [
+      "nato-study-1995",
+      "TODO:madrid-declaration-1997"
+    ]
+  },
+  {
+    "id": "w1999",
+    "kind": "wave",
+    "date": "1999-03-12",
+    "title": "Czech Republic, Hungary and Poland join",
+    "summary": "The Czech Republic, Hungary and Poland joined on 12 March 1999, the first former Warsaw Pact members to do so.",
+    "countryIds": [
+      "cze",
+      "hun",
+      "pol"
+    ],
+    "focus": [
+      "cze",
+      "hun",
+      "pol"
+    ],
+    "slot": "left",
+    "mapState": "members-1999",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "prague-2002",
+    "kind": "summit",
+    "date": "2002-11-21",
+    "title": "Prague Summit invites seven countries",
+    "summary": "At the Prague Summit on 21 November 2002, NATO invited Bulgaria, Estonia, Latvia, Lithuania, Romania, Slovakia and Slovenia to begin accession talks.",
+    "countryIds": [
+      "cze",
+      "bgr",
+      "est",
+      "lva",
+      "ltu",
+      "rou",
+      "svk",
+      "svn"
+    ],
+    "focus": [
+      "bgr",
+      "est",
+      "lva",
+      "ltu",
+      "rou",
+      "svk",
+      "svn"
+    ],
+    "steps": [
+      [
+        "hostCity"
+      ],
+      [
+        "bgr",
+        "est",
+        "lva",
+        "ltu",
+        "rou",
+        "svk",
+        "svn"
+      ]
+    ],
+    "hostCity": {
+      "name": "Prague",
+      "lon": 14.42,
+      "lat": 50.08
+    },
+    "slot": "left",
+    "mapState": "members-2002",
+    "sourceIds": [
+      "TODO:prague-declaration"
+    ]
+  },
+  {
+    "id": "w2004",
+    "kind": "wave",
+    "date": "2004-03-29",
+    "title": "Seven countries join, including the Baltic states",
+    "summary": "Bulgaria, Estonia, Latvia, Lithuania, Romania, Slovakia and Slovenia joined on 29 March 2004: the largest single enlargement, and the first to include former Soviet republics.",
+    "countryIds": [
+      "bgr",
+      "est",
+      "lva",
+      "ltu",
+      "rou",
+      "svk",
+      "svn"
+    ],
+    "focus": [
+      "bgr",
+      "est",
+      "lva",
+      "ltu",
+      "rou",
+      "svk",
+      "svn"
+    ],
+    "slot": "left",
+    "mapState": "members-2004",
+    "contested": [
+      {
+        "label": "Russian officials said",
+        "text": "enlargement to the Baltic states, former Soviet republics on Russia’s border, brought NATO’s military infrastructure closer to Russia.",
+        "sourceIds": [
+          "TODO:russian-statement-2004"
+        ]
+      },
+      {
+        "label": "Allied and Baltic governments said",
+        "text": "each state had the right to choose its own security arrangements, and the Baltic states had applied of their own accord after regaining independence in 1991.",
+        "sourceIds": [
+          "nato-study-1995",
+          "TODO:baltic-applications"
+        ]
+      }
+    ],
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "bucharest-2008",
+    "kind": "summit",
+    "date": "2008-04-03",
+    "title": "Bucharest Summit invites Albania and Croatia",
+    "summary": "At the Bucharest Summit in April 2008, NATO invited Albania and Croatia to begin accession talks and agreed that Ukraine and Georgia would become members, without setting a date.",
+    "countryIds": [
+      "rou",
+      "alb",
+      "hrv",
+      "ukr",
+      "geo"
+    ],
+    "focus": [
+      "alb",
+      "hrv",
+      "ukr",
+      "geo"
+    ],
+    "steps": [
+      [
+        "hostCity"
+      ],
+      [
+        "alb",
+        "hrv",
+        "ukr",
+        "geo"
+      ]
+    ],
+    "hostCity": {
+      "name": "Bucharest",
+      "lon": 26.1,
+      "lat": 44.43
+    },
+    "slot": "left",
+    "mapState": "members-2008-04",
+    "map": {
+      "groups": [
+        {
+          "label": "Ukraine and Georgia: told they will become members, no date set (hatched)",
+          "fill": "seeking",
+          "ids": [
+            "ukr",
+            "geo"
+          ]
+        }
+      ]
+    },
+    "sourceIds": [
+      "TODO:bucharest-declaration"
+    ]
+  },
+  {
+    "id": "georgia-2008",
+    "kind": "event",
+    "date": "2008-08-12",
+    "title": "War between Russia and Georgia",
+    "summary": "In August 2008 fighting between Georgia and Russia over South Ossetia ended in a ceasefire after five days. Russia then recognised Abkhazia and South Ossetia as independent.",
+    "countryIds": [
+      "geo",
+      "rus"
+    ],
+    "focus": [
+      "geo",
+      "abkhazia",
+      "south-ossetia"
+    ],
+    "slot": "left",
+    "mapState": "members-2008-08",
+    "sourceIds": [
+      "TODO:georgia-2008"
+    ]
+  },
+  {
+    "id": "w2009",
+    "kind": "wave",
+    "date": "2009-04-01",
+    "title": "Albania and Croatia join",
+    "summary": "Albania and Croatia joined on 1 April 2009, days before the alliance’s 60th-anniversary summit in Strasbourg and Kehl.",
+    "countryIds": [
+      "alb",
+      "hrv"
+    ],
+    "focus": [
+      "alb",
+      "hrv"
+    ],
+    "slot": "left",
+    "mapState": "members-2009",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "france-2009",
+    "kind": "structure",
+    "date": "2009-04-04",
+    "title": "France returns to the integrated military command",
+    "summary": "France rejoined NATO’s integrated military command in 2009 after 43 years outside it. President Nicolas Sarkozy announced the decision in March.",
+    "countryIds": [
+      "fra"
+    ],
+    "focus": [
+      "fra"
+    ],
+    "slot": "right",
+    "mapState": "members-2009",
+    "sourceIds": [
+      "TODO:france-2009"
+    ]
+  },
+  {
+    "id": "crimea-2014",
+    "kind": "event",
+    "date": "2014-03-18",
+    "title": "Russia annexes Crimea",
+    "summary": "In March 2014 Russia annexed Ukraine’s Crimean peninsula after a referendum that the UN General Assembly declared invalid. Fighting began in eastern Ukraine that April.",
+    "countryIds": [
+      "ukr",
+      "rus"
+    ],
+    "focus": [
+      "crimea"
+    ],
+    "slot": "top",
+    "mapState": "members-2014",
+    "contested": [
+      {
+        "label": "Russian officials said",
+        "text": "NATO’s expansion and the prospect of Ukrainian membership threatened Russia’s security.",
+        "sourceIds": [
+          "TODO:kremlin-address-2014-03-18"
+        ]
+      },
+      {
+        "label": "NATO says",
+        "text": "it is a defensive alliance that poses no threat to Russia, and that Ukraine’s choices are its own.",
+        "sourceIds": [
+          "nato-record"
+        ]
+      },
+      {
+        "label": "Historians and analysts disagree on",
+        "text": "how far NATO enlargement, rather than events inside Ukraine and Russia, explains the crisis.",
+        "sourceIds": [
+          "TODO:scholarship-2014"
+        ]
+      }
+    ],
+    "sourceIds": [
+      "TODO:unga-68-262"
+    ]
+  },
+  {
+    "id": "w2017",
+    "kind": "wave",
+    "date": "2017-06-05",
+    "title": "Montenegro joins",
+    "summary": "Montenegro became the alliance’s 29th member on 5 June 2017.",
+    "countryIds": [
+      "mne"
+    ],
+    "focus": [
+      "mne"
+    ],
+    "slot": "left",
+    "mapState": "members-2017",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "brussels-2018",
+    "kind": "summit",
+    "date": "2018-07-11",
+    "title": "Brussels Summit invites North Macedonia to talks",
+    "summary": "At the Brussels Summit in July 2018, NATO invited North Macedonia to begin accession talks, after Athens and Skopje agreed the Prespa deal on the country’s name.",
+    "countryIds": [
+      "bel",
+      "mkd",
+      "grc"
+    ],
+    "focus": [
+      "mkd",
+      "grc"
+    ],
+    "steps": [
+      [
+        "hostCity"
+      ],
+      [
+        "mkd",
+        "grc"
+      ]
+    ],
+    "hostCity": {
+      "name": "Brussels",
+      "lon": 4.35,
+      "lat": 50.85
+    },
+    "slot": "left",
+    "mapState": "members-2018",
+    "sourceIds": [
+      "TODO:brussels-declaration-2018"
+    ]
+  },
+  {
+    "id": "w2020",
+    "kind": "wave",
+    "date": "2020-03-27",
+    "title": "North Macedonia joins",
+    "summary": "North Macedonia became the alliance’s 30th member on 27 March 2020.",
+    "countryIds": [
+      "mkd"
+    ],
+    "focus": [
+      "mkd"
+    ],
+    "slot": "left",
+    "mapState": "members-2020",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "invasion-2022",
+    "kind": "event",
+    "date": "2022-02-24",
+    "title": "Russia launches a full-scale invasion of Ukraine",
+    "summary": "On 24 February 2022 Russia launched a full-scale invasion of Ukraine. Russian forces had held Crimea and parts of eastern Ukraine since 2014.",
+    "countryIds": [
+      "ukr",
+      "rus"
+    ],
+    "focus": [
+      "ukr"
+    ],
+    "slot": "left",
+    "mapState": "members-2022-02",
+    "contested": [
+      {
+        "label": "Russian officials said",
+        "text": "the invasion answered threats to Russia’s security, including NATO’s expansion and its ties with Ukraine.",
+        "sourceIds": [
+          "TODO:kremlin-address-2022-02-24"
+        ]
+      },
+      {
+        "label": "NATO says",
+        "text": "the war was the choice of Russia’s leadership and that enlargement threatened no one.",
+        "sourceIds": [
+          "nato-record"
+        ]
+      },
+      {
+        "label": "Historians and analysts disagree on",
+        "text": "how much weight NATO enlargement carries among the war’s causes.",
+        "sourceIds": [
+          "TODO:scholarship-2022"
+        ]
+      }
+    ],
+    "sourceIds": [
+      "nato-ukraine"
+    ]
+  },
+  {
+    "id": "apply-2022",
+    "kind": "event",
+    "date": "2022-05-18",
+    "title": "Finland and Sweden apply to join",
+    "summary": "Finland and Sweden submitted applications to join NATO on 18 May 2022, ending long traditions of military non-alignment.",
+    "countryIds": [
+      "fin",
+      "swe"
+    ],
+    "focus": [
+      "fin",
+      "swe"
+    ],
+    "slot": "left",
+    "mapState": "members-2022-05",
+    "contested": [
+      {
+        "label": "The Finnish and Swedish governments said",
+        "text": "Russia’s full-scale invasion of Ukraine had changed their security environment, and that membership was now the best way to keep their countries secure.",
+        "sourceIds": [
+          "TODO:fin-swe-applications"
+        ]
+      },
+      {
+        "label": "Russian officials said",
+        "text": "the two countries’ membership would harm European security and that Russia would respond.",
+        "sourceIds": [
+          "TODO:russian-statement-2022-05"
+        ]
+      }
+    ],
+    "sourceIds": [
+      "TODO:fin-swe-applications"
+    ]
+  },
+  {
+    "id": "madrid-2022",
+    "kind": "summit",
+    "date": "2022-06-29",
+    "title": "Madrid Summit invites Finland and Sweden",
+    "summary": "At the Madrid Summit on 29 June 2022, NATO invited Finland and Sweden to join, a day after the two countries signed a memorandum with Turkey.",
+    "countryIds": [
+      "esp",
+      "fin",
+      "swe",
+      "tur"
+    ],
+    "focus": [
+      "fin",
+      "swe"
+    ],
+    "steps": [
+      [
+        "hostCity"
+      ],
+      [
+        "fin",
+        "swe"
+      ]
+    ],
+    "hostCity": {
+      "name": "Madrid",
+      "lon": -3.7,
+      "lat": 40.42
+    },
+    "slot": "left",
+    "mapState": "members-2022-06",
+    "sourceIds": [
+      "TODO:madrid-declaration-2022"
+    ]
+  },
+  {
+    "id": "w2023",
+    "kind": "wave",
+    "date": "2023-04-04",
+    "title": "Finland joins",
+    "summary": "Finland became the alliance’s 31st member on 4 April 2023, after Turkey’s parliament completed the last ratification.",
+    "countryIds": [
+      "fin"
+    ],
+    "focus": [
+      "fin"
+    ],
+    "slot": "left",
+    "mapState": "members-2023",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "w2024",
+    "kind": "wave",
+    "date": "2024-03-07",
+    "title": "Sweden joins",
+    "summary": "Sweden became the alliance’s 32nd member on 7 March 2024, after Hungary’s parliament completed the last ratification in February.",
+    "countryIds": [
+      "swe"
+    ],
+    "focus": [
+      "swe"
+    ],
+    "slot": "left",
+    "mapState": "members-2024",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "seek-ukr",
+    "kind": "seeking",
+    "date": "2026-11-27",
+    "heading": "Seeking to join",
+    "title": "Ukraine",
+    "summary": "NATO lists Ukraine among three partner countries that have declared membership aspirations. It is the only one of the three to have submitted a formal application, in September 2022. Allies agreed at Bucharest in 2008 that Ukraine would become a member. Ukraine later adopted a non-bloc law, dropped it, and wrote the membership goal into its constitution. Allies have since removed the Membership Action Plan requirement and called its path to membership irreversible. The July 2026 Ankara Summit Declaration pledged continued support without mentioning membership.",
+    "countryIds": [
+      "ukr"
+    ],
+    "focus": [
+      "ukr"
+    ],
+    "slot": "left",
+    "mapState": "members-2026",
+    "contested": [
+      {
+        "label": "Allied leaders said",
+        "text": "at Bucharest in 2008 that Ukraine will become a member of NATO, without setting a date or a plan.",
+        "sourceIds": [
+          "TODO:bucharest-declaration"
+        ]
+      },
+      {
+        "label": "Russian officials said",
+        "text": "Ukraine’s membership would threaten Russia’s security.",
+        "sourceIds": [
+          "TODO:russian-statement-2008"
+        ]
+      },
+      {
+        "label": "Historians and analysts disagree on",
+        "text": "whether a promise of membership without a timetable made Ukraine more or less secure.",
+        "sourceIds": [
+          "TODO:scholarship-2008"
+        ]
+      }
+    ],
+    "keyDates": [
+      {
+        "date": "2008-04",
+        "text": "Bucharest declaration that Ukraine will become a member"
+      },
+      {
+        "date": "2010-07",
+        "text": "Non-bloc law adopted"
+      },
+      {
+        "date": "2014-12",
+        "text": "Non-bloc status dropped"
+      },
+      {
+        "date": "2019-02",
+        "text": "Membership goal written into the constitution"
+      },
+      {
+        "date": "2022-09-30",
+        "text": "Formal application submitted"
+      },
+      {
+        "date": "2023-07",
+        "text": "Vilnius Summit waives the Membership Action Plan"
+      },
+      {
+        "date": "2024-07",
+        "text": "Washington Summit describes an irreversible path to membership"
+      },
+      {
+        "date": "2026-07-08",
+        "text": "Ankara Summit Declaration pledges support without mentioning membership"
+      }
+    ],
+    "sourceIds": [
+      "nato-enlargement",
+      "nato-ukraine",
+      "ankara-2026"
+    ]
+  },
+  {
+    "id": "seek-geo",
+    "kind": "seeking",
+    "date": "2026-11-27",
+    "heading": "Seeking to join",
+    "title": "Georgia",
+    "summary": "Georgia has declared its aim to join NATO. Allies agreed at Bucharest in 2008 that Georgia would become a member, without setting a date. Since 2014 a Substantial NATO-Georgia Package has supported its defence reforms. The July 2026 Ankara Summit Declaration does not mention Georgia.",
+    "countryIds": [
+      "geo"
+    ],
+    "focus": [
+      "geo"
+    ],
+    "slot": "left",
+    "mapState": "members-2026",
+    "contested": [
+      {
+        "label": "Allied leaders said",
+        "text": "at Bucharest in 2008 that Georgia will become a member of NATO, without setting a date or a plan.",
+        "sourceIds": [
+          "TODO:bucharest-declaration"
+        ]
+      },
+      {
+        "label": "Russian officials said",
+        "text": "Georgia’s membership would threaten Russia’s security.",
+        "sourceIds": [
+          "TODO:russian-statement-2008"
+        ]
+      },
+      {
+        "label": "Historians and analysts disagree on",
+        "text": "whether a promise of membership without a timetable made Georgia more or less secure.",
+        "sourceIds": [
+          "TODO:scholarship-2008"
+        ]
+      }
+    ],
+    "keyDates": [
+      {
+        "date": "2008-04",
+        "text": "Bucharest declaration that Georgia will become a member"
+      },
+      {
+        "date": "2014-09",
+        "text": "Substantial NATO-Georgia Package agreed"
+      },
+      {
+        "date": "2026-07-08",
+        "text": "Not mentioned in the Ankara Summit Declaration"
+      }
+    ],
+    "sourceIds": [
+      "nato-enlargement",
+      "nato-georgia",
+      "ankara-2026"
+    ]
+  },
+  {
+    "id": "seek-bih",
+    "kind": "seeking",
+    "date": "2026-11-27",
+    "heading": "Seeking to join",
+    "title": "Bosnia and Herzegovina",
+    "summary": "Bosnia and Herzegovina has declared its aim to join NATO. It was invited to join the Membership Action Plan in 2010. In October 2025 it agreed its first Individually Tailored Partnership Programme with NATO.",
+    "countryIds": [
+      "bih"
+    ],
+    "focus": [
+      "bih"
+    ],
+    "slot": "left",
+    "mapState": "members-2026",
+    "keyDates": [
+      {
+        "date": "2010-04",
+        "text": "Invited to join the Membership Action Plan"
+      },
+      {
+        "date": "2025-10",
+        "text": "First Individually Tailored Partnership Programme"
+      }
+    ],
+    "sourceIds": [
+      "nato-enlargement",
+      "nato-bih"
+    ]
+  },
+  {
+    "id": "summary",
+    "kind": "summary",
+    "date": "2026-11-27",
+    "heading": "NATO in 2026",
+    "title": "From 12 members to 32",
+    "summary": "NATO was founded in 1949 by twelve countries in North America and Western Europe, early in the Cold War. By 1982 it had sixteen members. After the Cold War ended and the Soviet Union dissolved, it took in former Warsaw Pact states and former Soviet and Yugoslav republics in several rounds. Finland and Sweden joined in 2023 and 2024. In 2026 NATO has 32 members and its headquarters is in Brussels. Its Secretary General is Mark Rutte. Its core purpose remains collective defence.",
+    "countryIds": [],
+    "focus": [
+      "usa",
+      "can",
+      "gbr",
+      "fra",
+      "bel",
+      "nld",
+      "lux",
+      "dnk",
+      "nor",
+      "isl",
+      "ita",
+      "prt",
+      "grc",
+      "tur",
+      "deu",
+      "esp",
+      "cze",
+      "hun",
+      "pol",
+      "bgr",
+      "est",
+      "lva",
+      "ltu",
+      "rou",
+      "svk",
+      "svn",
+      "alb",
+      "hrv",
+      "mne",
+      "mkd",
+      "fin",
+      "swe"
+    ],
+    "slot": "bottom",
+    "mapState": "members-2026",
+    "sourceIds": [
+      "nato-enlargement",
+      "TODO:nato-sg"
+    ]
+  }
+]

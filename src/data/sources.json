@@ -1,0 +1,142 @@
+[
+  {
+    "id": "nato-enlargement",
+    "title": "Enlargement and Article 10",
+    "publisher": "NATO",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/enlargement-and-article-10",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "nato-map",
+    "title": "Membership Action Plan (MAP)",
+    "publisher": "NATO",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/membership-action-plan-map",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "nato-study-1995",
+    "title": "Study on NATO Enlargement",
+    "publisher": "NATO",
+    "date": "1995-09-03",
+    "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/1995/09/03/study-on-nato-enlargement",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "ankara-2026",
+    "title": "The Ankara Summit Declaration",
+    "publisher": "NATO",
+    "date": "2026-07-08",
+    "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2026/07/08/the-ankara-summit-declaration",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "nato-ukraine",
+    "title": "Relations with Ukraine",
+    "publisher": "NATO",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-ukraine",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "nato-georgia",
+    "title": "Relations with Georgia",
+    "publisher": "NATO",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-georgia",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "nato-bih",
+    "title": "Relations with Bosnia and Herzegovina",
+    "publisher": "NATO",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-bosnia-and-herzegovina",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "nato-record",
+    "title": "Setting the record straight",
+    "publisher": "NATO",
+    "url": "https://www.nato.int/en/what-we-do/wider-activities/natos-approach-to-counter-information-threats/setting-the-record-straight",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "nsa-gorbachev",
+    "title": "NATO Expansion: What Gorbachev Heard",
+    "publisher": "National Security Archive",
+    "date": "2017-12-12",
+    "url": "https://nsarchive.gwu.edu/briefing-book/russia-programs/2017-12-12/nato-expansion-what-gorbachev-heard-western-leaders-early",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "putin-munich-2007",
+    "author": "Vladimir Putin",
+    "title": "Speech at the Munich Conference on Security Policy",
+    "publisher": "President of Russia (Kremlin transcript)",
+    "date": "2007-02-10",
+    "url": "http://en.kremlin.ru/events/president/transcripts/24034",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "shifrinson-2016",
+    "author": "Joshua R. Itzkowitz Shifrinson",
+    "title": "Deal or No Deal? The End of the Cold War and the U.S. Offer to Limit NATO Expansion",
+    "publisher": "International Security 40(4)",
+    "date": "2016",
+    "url": "https://doi.org/10.1162/ISEC_a_00236",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "kramer-shifrinson-2017",
+    "author": "Mark Kramer and Joshua R. Itzkowitz Shifrinson",
+    "title": "Correspondence: NATO Enlargement—Was There a Promise?",
+    "publisher": "International Security 42(1)",
+    "date": "2017",
+    "url": "https://www.belfercenter.org/publication/correspondence-nato-enlargement-was-there-promise",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "sarotte-2019",
+    "author": "M. E. Sarotte",
+    "title": "How to Enlarge NATO: The Debate inside the Clinton Administration, 1993–95",
+    "publisher": "International Security 44(1)",
+    "date": "2019",
+    "accessed": "2026-11-25"
+  },
+  {
+    "id": "cshapes",
+    "author": "Guy Schvitz, Seraina Rüegger, Luc Girardin, Lars-Erik Cederman, Nils Weidmann and Kristian Skrede Gleditsch",
+    "title": "Mapping The International System, 1886-2017: The CShapes 2.0 Dataset",
+    "publisher": "Journal of Conflict Resolution 66(1): 144–61",
+    "date": "2022",
+    "url": "https://doi.org/10.1177/00220027211013563",
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "ne-disputed",
+    "title": "Admin 0 – Breakaway, Disputed Areas, 1:50m",
+    "publisher": "Natural Earth",
+    "url": "https://www.naturalearthdata.com/",
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "ne-countries",
+    "title": "Admin 0 – Countries, 1:50m (Greenland, Faroe Islands, Svalbard, Jan Mayen and Franz Josef Land only)",
+    "publisher": "Natural Earth",
+    "url": "https://www.naturalearthdata.com/",
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "gw-states",
+    "author": "Kristian S. Gleditsch and Michael D. Ward",
+    "title": "Interstate System Membership: A Revised List of the Independent States since 1816 (list version 7.0)",
+    "publisher": "International Interactions 25: 393–413",
+    "date": "1999",
+    "url": "http://ksgleditsch.com/statelist.html",
+    "accessed": "2026-11-27"
+  },
+  {
+    "id": "wcag",
+    "title": "Web Content Accessibility Guidelines (WCAG) 2.2",
+    "publisher": "W3C",
+    "url": "https://www.w3.org/TR/WCAG22/",
+    "accessed": "2026-11-25"
+  }
+]

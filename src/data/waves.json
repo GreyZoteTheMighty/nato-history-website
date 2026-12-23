@@ -1,0 +1,13 @@
+[
+  { "id": "w1949", "date": "1949-04-04", "name": "Founding", "colorToken": "wave-01" },
+  { "id": "w1952", "date": "1952-02-18", "name": "Greece and Turkey", "colorToken": "wave-02" },
+  { "id": "w1955", "date": "1955-05-06", "name": "West Germany", "colorToken": "wave-03" },
+  { "id": "w1982", "date": "1982-05-30", "name": "Spain", "colorToken": "wave-04" },
+  { "id": "w1999", "date": "1999-03-12", "name": "Czech Republic, Hungary and Poland", "colorToken": "wave-05" },
+  { "id": "w2004", "date": "2004-03-29", "name": "Seven countries", "colorToken": "wave-06" },
+  { "id": "w2009", "date": "2009-04-01", "name": "Albania and Croatia", "colorToken": "wave-07" },
+  { "id": "w2017", "date": "2017-06-05", "name": "Montenegro", "colorToken": "wave-08" },
+  { "id": "w2020", "date": "2020-03-27", "name": "North Macedonia", "colorToken": "wave-09" },
+  { "id": "w2023", "date": "2023-04-04", "name": "Finland", "colorToken": "wave-10" },
+  { "id": "w2024", "date": "2024-03-07", "name": "Sweden", "colorToken": "wave-11" }
+]

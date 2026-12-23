@@ -1,0 +1,133 @@
+{
+  "_comment": "Map build configuration. Every departure from the raw CShapes 2.0 snapshot is listed here with its reason. Read by build-map.mjs and check-map.mjs.",
+
+  "cshapesLastDate": "2019-12-31",
+  "post2019": {
+    "rule": "Map states dated after 2019-12-31 use the CShapes snapshot for 2019-12-31.",
+    "confirmed": false,
+    "todo": "TODO(fact-check): confirm from an allowed source that no internationally recognised border inside the map frame changed between 2020 and the launch date. Until confirmed, build-map prints a warning and the launch check fails."
+  },
+
+  "recognisedBorders": [
+    {
+      "gw": [365, 369],
+      "from": "2014-03-18",
+      "useShapesOn": "2014-03-17",
+      "reason": "CShapes 2.0 codes de facto control and moves Crimea from Ukraine (369) to Russia (365) on 2014-03-18. The brief requires internationally recognised borders, so later snapshots keep both countries' CShapes shapes from 2014-03-17. Crimea is then hatched from the Natural Earth overlay."
+    }
+  ],
+
+  "mainTerritory": {
+    "_comment": "CShapes units that are not independent states but are coloured as part of a state's main national territory.",
+    "3": { "id": "usa", "reason": "Alaska is a separate CShapes unit until 1959; the brief colours it as part of the United States." }
+  },
+
+  "timeDependentIds": [
+    { "gw": 365, "before": "1991-12-26", "id": "sun", "after": "rus" }
+  ],
+
+  "gwToId": {
+    "2": "usa", "4": "haw", "6": "pri", "20": "can", "21": "nfl", "31": "bhs", "40": "cub", "41": "hti", "42": "dom",
+    "51": "jam", "52": "tto", "53": "brb", "65": "glp", "66": "mtq", "70": "mex", "80": "blz", "90": "gtm", "91": "hnd",
+    "92": "slv", "93": "nic", "94": "cri", "95": "pan", "100": "col", "101": "ven", "110": "guy", "115": "sur",
+    "120": "guf", "130": "ecu", "135": "per", "140": "bra", "145": "bol", "150": "pry", "155": "chl", "160": "arg",
+    "165": "ury",
+    "200": "gbr", "205": "irl", "210": "nld", "211": "bel", "212": "lux", "220": "fra", "225": "che", "230": "esp",
+    "235": "prt", "255": "deu", "260": "deu", "265": "ddr", "290": "pol", "305": "aut", "310": "hun", "315": "csk",
+    "316": "cze", "317": "svk", "325": "ita", "338": "mlt", "339": "alb", "340": "srb", "341": "mne", "343": "mkd",
+    "344": "hrv", "345": "yug", "346": "bih", "347": "kos", "349": "svn", "350": "grc", "352": "cyp", "355": "bgr",
+    "359": "mda", "360": "rou", "366": "est", "367": "lva", "368": "ltu", "369": "ukr", "370": "blr",
+    "371": "arm", "372": "geo", "373": "aze", "375": "fin", "380": "swe", "385": "nor", "390": "dnk", "395": "isl",
+    "402": "cpv", "404": "gnb", "411": "gnq", "420": "gmb", "432": "mli", "433": "sen", "434": "ben", "435": "mrt",
+    "436": "ner", "437": "civ", "438": "gin", "439": "bfa", "471": "cmr", "475": "nga", "483": "tcd", "522": "dji",
+    "530": "eth", "531": "eri", "600": "mar", "615": "dza", "616": "tun", "620": "lby", "625": "sdn", "626": "ssd",
+    "630": "irn", "640": "tur", "645": "irq", "651": "egy", "652": "syr", "660": "lbn", "663": "jor", "666": "isr",
+    "670": "sau", "678": "yem", "679": "yem", "680": "ymd", "690": "kwt", "692": "bhr", "694": "qat", "696": "are",
+    "698": "omn", "700": "afg", "701": "tkm", "702": "tjk", "703": "kgz", "704": "uzb", "705": "kaz", "710": "chn",
+    "712": "mng", "731": "prk", "800": "tha", "732": "kor", "740": "jpn", "750": "ind", "770": "pak", "900": "aus", "920": "nzl",
+    "560": "zaf", "450": "lbr"
+  },
+
+  "dependencyOwners": {
+    "_comment": "Who ruled each colony, protectorate, mandate or other dependency, for the map states listed. A dependency is shaded with its ruler's map group (the 1945 Allies and Axis map); it is never coloured as a NATO member. Ruler means the legal ruler on the map date, even where another power occupied the territory (French Indochina, the Dutch East Indies, Burma and Malaya under Japan; Libya, Eritrea and Italian Somaliland under British or French military administration). Entries are G&W codes, or ne:<key> for a Natural Earth gap fill. build-map fails if a dependency on a listed map state is in neither 'owners' nor 'none'.",
+    "mapStates": ["1945-allies-axis"],
+    "owners": {
+      "gbr": [21, 31, 51, 52, 53, 80, 110, 338, 352, 420, 451, 452, 462, 472, 475, 500, 501, 510, 511, 521, 551, 552, 553, 570, 571, 572, 590, 625, 663, 665, 681, 6812, 694, 696, 750, 775, 780, 781, 821, 822, 823, 824, 827, 835, 940, 950],
+      "fra": [65, 66, 120, 1201, 432, 433, 434, 435, 436, 437, 438, 461, 471, 481, 482, 483, 484, 522, 580, 585, 600, 615, 616, 652, 811, 812, 815, 930, 960],
+      "bel": [490, 515],
+      "nld": [115, 850],
+      "prt": [402, 404, 540, 541, 860],
+      "esp": [411, 602, 610],
+      "usa": [4, 6, 840],
+      "zaf": [565],
+      "aus": [911, 912],
+      "ita": [531, 620, 5200],
+      "jpn": [713, 730, 7351],
+      "dnk": ["ne:grl", "ne:fro"]
+    },
+    "none": { "760": "Bhutan: its foreign relations were guided by Britain under the 1910 Treaty of Punakha, but it was not a British dependency." },
+    "todo": "TODO(fact-check): the rulers above are drafted from general knowledge and must be confirmed against an allowed source."
+  },
+
+  "gapFill": {
+    "_comment": "Territories CShapes 2.0 does not map, taken from Natural Earth 1:50m Admin 0 countries (public domain). Chosen by the site owner on 2026-11-27.",
+    "items": [
+      { "key": "grl", "adm0": "GRL", "id": "grl", "kind": "dependency", "name": "Greenland" },
+      { "key": "fro", "adm0": "FRO", "id": "fro", "kind": "dependency", "name": "Faroe Islands" },
+      { "key": "svalbard", "adm0": "NOR", "within": [10, 74, 35, 81], "id": "nor", "kind": "state", "name": "Svalbard (Norway)" },
+      { "key": "jan-mayen", "adm0": "NOR", "within": [-9.5, 70.7, -7.5, 71.3], "id": "nor", "kind": "state", "name": "Jan Mayen (Norway)" },
+      { "key": "franz-josef", "adm0": "RUS", "within": [44, 79.5, 66, 82.5], "gw": 365, "kind": "state", "name": "Franz Josef Land" }
+    ]
+  },
+
+  "overlays": {
+    "_comment": "Natural Earth breakaway and disputed areas used as hatched overlays. 'from' is the first map date on which the hatch is drawn. Notes live in src/data/countries.json under the same id.",
+    "items": [
+      { "id": "crimea", "brk": "B89", "from": "2014-03-18" },
+      { "id": "donetsk", "brk": "C02", "from": "2014-04-07" },
+      { "id": "luhansk", "brk": "C03", "from": "2014-04-27" },
+      { "id": "abkhazia", "brk": "B35", "from": "1993-09-30" },
+      { "id": "south-ossetia", "brk": "B37", "from": "1992-06-24" },
+      { "id": "transnistria", "brk": "B36", "from": "1992-07-21" },
+      { "id": "n-cyprus", "brk": "B20", "from": "1974-08-16", "style": "dotted" }
+    ],
+    "todo": "TODO(fact-check): every 'from' date above is drafted from general knowledge and must be confirmed against an allowed source."
+  },
+
+  "sets": {
+    "world": { "projection": "equalEarth", "simplifyIntervalMeters": 12000, "minIslandKm2": 800, "clipLat": [-60, 90] },
+    "frame": { "projection": "azimuthalEqualArea", "simplifyIntervalMeters": 2500, "minIslandKm2": 60, "clipLat": [0, 90] }
+  },
+
+  "mapStates": [
+    { "id": "1945-allies-axis", "set": "world", "date": "1945-05-07", "note": "Day of Germany's surrender at Reims; CShapes still has Germany as one unit." },
+    { "id": "1948-blocs", "set": "world", "date": "1948-06-24" },
+    { "id": "members-1949", "set": "frame", "date": "1949-04-04" },
+    { "id": "members-1952", "set": "frame", "date": "1952-02-18" },
+    { "id": "members-1955", "set": "frame", "date": "1955-05-14" },
+    { "id": "members-1966", "set": "frame", "date": "1966-07-01" },
+    { "id": "members-1974", "set": "frame", "date": "1974-08-16" },
+    { "id": "members-1980", "set": "frame", "date": "1980-10-20" },
+    { "id": "members-1982", "set": "frame", "date": "1982-05-30" },
+    { "id": "members-1990", "set": "frame", "date": "1990-10-03" },
+    { "id": "members-1991-07", "set": "frame", "date": "1991-07-01" },
+    { "id": "members-1991-12", "set": "frame", "date": "1991-12-26" },
+    { "id": "members-1997", "set": "frame", "date": "1997-07-08" },
+    { "id": "members-1999", "set": "frame", "date": "1999-03-12" },
+    { "id": "members-2002", "set": "frame", "date": "2002-11-21" },
+    { "id": "members-2004", "set": "frame", "date": "2004-03-29" },
+    { "id": "members-2008-04", "set": "frame", "date": "2008-04-03" },
+    { "id": "members-2008-08", "set": "frame", "date": "2008-08-12" },
+    { "id": "members-2009", "set": "frame", "date": "2009-04-04" },
+    { "id": "members-2014", "set": "frame", "date": "2014-03-18" },
+    { "id": "members-2017", "set": "frame", "date": "2017-06-05" },
+    { "id": "members-2018", "set": "frame", "date": "2018-07-11" },
+    { "id": "members-2020", "set": "frame", "date": "2020-03-27" },
+    { "id": "members-2022-02", "set": "frame", "date": "2022-02-24" },
+    { "id": "members-2022-05", "set": "frame", "date": "2022-05-18" },
+    { "id": "members-2022-06", "set": "frame", "date": "2022-06-29" },
+    { "id": "members-2023", "set": "frame", "date": "2023-04-04" },
+    { "id": "members-2024", "set": "frame", "date": "2024-03-07" },
+    { "id": "members-2026", "set": "frame", "date": "2026-11-27" }
+  ]
+}

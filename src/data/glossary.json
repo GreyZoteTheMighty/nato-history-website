@@ -1,0 +1,98 @@
+[
+  {
+    "id": "art5",
+    "term": "Article 5",
+    "definition": "The collective defence clause of the North Atlantic Treaty: an armed attack against one or more members in Europe or North America is considered an attack against them all.",
+    "sourceIds": [
+      "TODO:north-atlantic-treaty"
+    ]
+  },
+  {
+    "id": "art6",
+    "term": "Article 6",
+    "definition": "Defines the area Article 5 covers: members’ territory in Europe and North America, Turkey, and islands under members’ jurisdiction in the North Atlantic north of the Tropic of Cancer, along with members’ forces, vessels and aircraft in those areas.",
+    "sourceIds": [
+      "TODO:north-atlantic-treaty"
+    ]
+  },
+  {
+    "id": "art10",
+    "term": "Article 10",
+    "definition": "Allows members, by unanimous agreement, to invite any other European state able to further the treaty’s principles and contribute to North Atlantic security.",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "open-door",
+    "term": "Open Door policy",
+    "definition": "NATO’s name for its policy, based on Article 10, of keeping membership open to European states that meet its conditions.",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "pfp",
+    "term": "Partnership for Peace",
+    "definition": "A programme launched in 1994 for practical cooperation between NATO and individual partner countries.",
+    "sourceIds": [
+      "TODO:pfp"
+    ]
+  },
+  {
+    "id": "map",
+    "term": "Membership Action Plan",
+    "definition": "A programme launched in 1999 that gives aspiring members advice, assistance and regular review. Taking part does not guarantee membership.",
+    "sourceIds": [
+      "nato-map"
+    ]
+  },
+  {
+    "id": "protocol",
+    "term": "Accession protocol",
+    "definition": "The agreement, signed by all members, that amends the treaty to admit a new member. Every member must ratify it before the new member can join.",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "nac",
+    "term": "North Atlantic Council",
+    "definition": "NATO’s main political decision-making body. Every member is represented, and decisions are taken by consensus.",
+    "sourceIds": [
+      "TODO:nac"
+    ]
+  },
+  {
+    "id": "imc",
+    "term": "Integrated military command",
+    "definition": "NATO’s structure of allied military headquarters and commanders. A member can stay in the alliance while outside it, as France did from 1966 to 2009.",
+    "sourceIds": [
+      "TODO:imc"
+    ]
+  },
+  {
+    "id": "wp",
+    "term": "Warsaw Pact",
+    "definition": "A military alliance of the Soviet Union and seven Central and Eastern European states, formed in 1955 and dissolved in 1991.",
+    "sourceIds": [
+      "TODO:warsaw-treaty"
+    ]
+  },
+  {
+    "id": "nrfa",
+    "term": "NATO-Russia Founding Act",
+    "definition": "An agreement signed in Paris in May 1997 setting out principles for relations between NATO and Russia. It created the NATO-Russia Permanent Joint Council.",
+    "sourceIds": [
+      "TODO:founding-act"
+    ]
+  },
+  {
+    "id": "nuc",
+    "term": "NATO-Ukraine Council",
+    "definition": "A body for consultation and decision-making between NATO members and Ukraine, created at the 2023 Vilnius Summit to replace the NATO-Ukraine Commission.",
+    "sourceIds": [
+      "nato-ukraine"
+    ]
+  }
+]

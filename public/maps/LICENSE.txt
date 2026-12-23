@@ -1,0 +1,7 @@
+Map data in this folder is derived from:
+
+- CShapes 2.0, Schvitz, Guy, Seraina Rüegger, Luc Girardin, Lars-Erik Cederman, Nils Weidmann, and Kristian Skrede Gleditsch. 2022. Mapping The International System, 1886-2017: The CShapes 2.0 Dataset. Journal of Conflict Resolution 66(1): 144–61. https://doi.org/10.1177/00220027211013563
+  Licensed CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/).
+  These derived files are shared under the same licence.
+- Natural Earth 1:50m Admin 0 countries and breakaway/disputed areas (public domain).
+- Gleditsch and Ward list of independent states, version 7.0, used to tell states from dependencies.

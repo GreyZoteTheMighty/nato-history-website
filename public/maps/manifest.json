@@ -1,0 +1,267 @@
+{
+  "generated": "2026-12-17",
+  "licence": "CC BY-NC-SA 4.0 (derived from CShapes 2.0); Natural Earth parts are public domain",
+  "states": [
+    {
+      "id": "1945-allies-axis",
+      "set": "world",
+      "date": "1945-05-07",
+      "bordersAsOf": "1945-05-07",
+      "file": "1945-allies-axis.topo.json",
+      "features": 169,
+      "bytes": 151953
+    },
+    {
+      "id": "1948-blocs",
+      "set": "world",
+      "date": "1948-06-24",
+      "bordersAsOf": "1948-06-24",
+      "file": "1948-blocs.topo.json",
+      "features": 173,
+      "bytes": 152086
+    },
+    {
+      "id": "members-1949",
+      "set": "frame",
+      "date": "1949-04-04",
+      "bordersAsOf": "1949-04-04",
+      "file": "members-1949.topo.json",
+      "features": 143,
+      "bytes": 480712
+    },
+    {
+      "id": "members-1952",
+      "set": "frame",
+      "date": "1952-02-18",
+      "bordersAsOf": "1952-02-18",
+      "file": "members-1952.topo.json",
+      "features": 143,
+      "bytes": 478072
+    },
+    {
+      "id": "members-1955",
+      "set": "frame",
+      "date": "1955-05-14",
+      "bordersAsOf": "1955-05-14",
+      "file": "members-1955.topo.json",
+      "features": 143,
+      "bytes": 477531
+    },
+    {
+      "id": "members-1966",
+      "set": "frame",
+      "date": "1966-07-01",
+      "bordersAsOf": "1966-07-01",
+      "file": "members-1966.topo.json",
+      "features": 135,
+      "bytes": 474226
+    },
+    {
+      "id": "members-1974",
+      "set": "frame",
+      "date": "1974-08-16",
+      "bordersAsOf": "1974-08-16",
+      "file": "members-1974.topo.json",
+      "features": 135,
+      "bytes": 473836
+    },
+    {
+      "id": "members-1980",
+      "set": "frame",
+      "date": "1980-10-20",
+      "bordersAsOf": "1980-10-20",
+      "file": "members-1980.topo.json",
+      "features": 133,
+      "bytes": 473334
+    },
+    {
+      "id": "members-1982",
+      "set": "frame",
+      "date": "1982-05-30",
+      "bordersAsOf": "1982-05-30",
+      "file": "members-1982.topo.json",
+      "features": 133,
+      "bytes": 473329
+    },
+    {
+      "id": "members-1990",
+      "set": "frame",
+      "date": "1990-10-03",
+      "bordersAsOf": "1990-10-03",
+      "file": "members-1990.topo.json",
+      "features": 131,
+      "bytes": 472283
+    },
+    {
+      "id": "members-1991-07",
+      "set": "frame",
+      "date": "1991-07-01",
+      "bordersAsOf": "1991-07-01",
+      "file": "members-1991-07.topo.json",
+      "features": 131,
+      "bytes": 472286
+    },
+    {
+      "id": "members-1991-12",
+      "set": "frame",
+      "date": "1991-12-26",
+      "bordersAsOf": "1991-12-26",
+      "file": "members-1991-12.topo.json",
+      "features": 146,
+      "bytes": 492883
+    },
+    {
+      "id": "members-1997",
+      "set": "frame",
+      "date": "1997-07-08",
+      "bordersAsOf": "1997-07-08",
+      "file": "members-1997.topo.json",
+      "features": 151,
+      "bytes": 496121
+    },
+    {
+      "id": "members-1999",
+      "set": "frame",
+      "date": "1999-03-12",
+      "bordersAsOf": "1999-03-12",
+      "file": "members-1999.topo.json",
+      "features": 151,
+      "bytes": 496121
+    },
+    {
+      "id": "members-2002",
+      "set": "frame",
+      "date": "2002-11-21",
+      "bordersAsOf": "2002-11-21",
+      "file": "members-2002.topo.json",
+      "features": 151,
+      "bytes": 496164
+    },
+    {
+      "id": "members-2004",
+      "set": "frame",
+      "date": "2004-03-29",
+      "bordersAsOf": "2004-03-29",
+      "file": "members-2004.topo.json",
+      "features": 151,
+      "bytes": 496164
+    },
+    {
+      "id": "members-2008-04",
+      "set": "frame",
+      "date": "2008-04-03",
+      "bordersAsOf": "2008-04-03",
+      "file": "members-2008-04.topo.json",
+      "features": 153,
+      "bytes": 497024
+    },
+    {
+      "id": "members-2008-08",
+      "set": "frame",
+      "date": "2008-08-12",
+      "bordersAsOf": "2008-08-12",
+      "file": "members-2008-08.topo.json",
+      "features": 153,
+      "bytes": 497024
+    },
+    {
+      "id": "members-2009",
+      "set": "frame",
+      "date": "2009-04-04",
+      "bordersAsOf": "2009-04-04",
+      "file": "members-2009.topo.json",
+      "features": 153,
+      "bytes": 497021
+    },
+    {
+      "id": "members-2014",
+      "set": "frame",
+      "date": "2014-03-18",
+      "bordersAsOf": "2014-03-18",
+      "file": "members-2014.topo.json",
+      "features": 154,
+      "bytes": 497524
+    },
+    {
+      "id": "members-2017",
+      "set": "frame",
+      "date": "2017-06-05",
+      "bordersAsOf": "2017-06-05",
+      "file": "members-2017.topo.json",
+      "features": 154,
+      "bytes": 497524
+    },
+    {
+      "id": "members-2018",
+      "set": "frame",
+      "date": "2018-07-11",
+      "bordersAsOf": "2018-07-11",
+      "file": "members-2018.topo.json",
+      "features": 154,
+      "bytes": 497524
+    },
+    {
+      "id": "members-2020",
+      "set": "frame",
+      "date": "2020-03-27",
+      "bordersAsOf": "2019-12-31",
+      "file": "members-2020.topo.json",
+      "features": 154,
+      "bytes": 497524
+    },
+    {
+      "id": "members-2022-02",
+      "set": "frame",
+      "date": "2022-02-24",
+      "bordersAsOf": "2019-12-31",
+      "file": "members-2022-02.topo.json",
+      "features": 154,
+      "bytes": 497527
+    },
+    {
+      "id": "members-2022-05",
+      "set": "frame",
+      "date": "2022-05-18",
+      "bordersAsOf": "2019-12-31",
+      "file": "members-2022-05.topo.json",
+      "features": 154,
+      "bytes": 497527
+    },
+    {
+      "id": "members-2022-06",
+      "set": "frame",
+      "date": "2022-06-29",
+      "bordersAsOf": "2019-12-31",
+      "file": "members-2022-06.topo.json",
+      "features": 154,
+      "bytes": 497527
+    },
+    {
+      "id": "members-2023",
+      "set": "frame",
+      "date": "2023-04-04",
+      "bordersAsOf": "2019-12-31",
+      "file": "members-2023.topo.json",
+      "features": 154,
+      "bytes": 497524
+    },
+    {
+      "id": "members-2024",
+      "set": "frame",
+      "date": "2024-03-07",
+      "bordersAsOf": "2019-12-31",
+      "file": "members-2024.topo.json",
+      "features": 154,
+      "bytes": 497524
+    },
+    {
+      "id": "members-2026",
+      "set": "frame",
+      "date": "2026-11-27",
+      "bordersAsOf": "2019-12-31",
+      "file": "members-2026.topo.json",
+      "features": 154,
+      "bytes": 497524
+    }
+  ]
+}

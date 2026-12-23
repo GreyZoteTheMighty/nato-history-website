@@ -1,0 +1,45 @@
+{
+  "_comment": "Raw map datasets. fetch-data.mjs downloads each into data-raw/ and refuses a file whose SHA-256 differs from the pinned value. Set sha256 to null to pin it on the next fetch.",
+  "files": [
+    {
+      "id": "cshapes",
+      "file": "CShapes-2.0.geojson",
+      "url": "https://icr.ethz.ch/data/cshapes/CShapes-2.0.geojson",
+      "licence": "CC BY-NC-SA 4.0",
+      "citation": "Schvitz, Guy, Seraina Rüegger, Luc Girardin, Lars-Erik Cederman, Nils Weidmann, and Kristian Skrede Gleditsch. 2022. Mapping The International System, 1886-2017: The CShapes 2.0 Dataset. Journal of Conflict Resolution 66(1): 144–61. https://doi.org/10.1177/00220027211013563",
+      "sha256": "384b1ea90b9419f30a858d7ec237c85a22c60d1b35b5f85f215a1204f9989d42"
+    },
+    {
+      "id": "ne-disputed",
+      "file": "ne_50m_admin_0_breakaway_disputed_areas.zip",
+      "url": "https://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_0_breakaway_disputed_areas.zip",
+      "licence": "Public domain",
+      "citation": "Natural Earth. Admin 0 – Breakaway, Disputed Areas, 1:50m. https://www.naturalearthdata.com/",
+      "sha256": "916aa95a9ce65bb1d551cf5fe1f689d96032a3498b053487bbd4a805650f8f4d"
+    },
+    {
+      "id": "gw-states",
+      "file": "iisystem.dat",
+      "url": "http://ksgleditsch.com/data/iisystem.dat",
+      "licence": "Free for research use with citation",
+      "citation": "Gleditsch, Kristian S. and Michael D. Ward. 1999. Interstate System Membership: A Revised List of the Independent States since 1816. International Interactions 25: 393-413. List version 7.0 (13 May 2021).",
+      "sha256": "c9e559020492c246d2d7b60ac5b6fbd75ba1e681136be2212ed1444b0a28e067"
+    },
+    {
+      "id": "gw-microstates",
+      "file": "microstatessystem.dat",
+      "url": "http://ksgleditsch.com/data/microstatessystem.dat",
+      "licence": "Free for research use with citation",
+      "citation": "Gleditsch and Ward, list of independent microstates, version 7.0.",
+      "sha256": "5a220717ca4fa27b69c4ef0670f9897438999ef5a08ee5e18dda84574e04b629"
+    },
+    {
+      "id": "ne-countries",
+      "file": "ne_50m_admin_0_countries.zip",
+      "url": "https://naciscdn.org/naturalearth/50m/cultural/ne_50m_admin_0_countries.zip",
+      "licence": "Public domain",
+      "citation": "Natural Earth. Admin 0 – Countries, 1:50m. https://www.naturalearthdata.com/. Used only for territories CShapes 2.0 does not map (Greenland, the Faroe Islands, Svalbard and Jan Mayen, Franz Josef Land).",
+      "sha256": "5fed433373581fa648920435f937d95f2d3c0200e067409c6478dcdf1b853139"
+    }
+  ]
+}

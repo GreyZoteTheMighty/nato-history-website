@@ -1,0 +1,760 @@
+[
+  {
+    "id": "usa",
+    "name": "United States",
+    "joined": "1949-04-04",
+    "waveId": "w1949",
+    "note": "Alaska is coloured as part of the United States. Puerto Rico and other territories stay grey.",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "can",
+    "name": "Canada",
+    "joined": "1949-04-04",
+    "waveId": "w1949",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "gbr",
+    "name": "United Kingdom",
+    "joined": "1949-04-04",
+    "waveId": "w1949",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "fra",
+    "name": "France",
+    "joined": "1949-04-04",
+    "waveId": "w1949",
+    "note": "Only metropolitan France is coloured. Overseas departments and territories stay grey.",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "bel",
+    "name": "Belgium",
+    "joined": "1949-04-04",
+    "waveId": "w1949",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "nld",
+    "name": "Netherlands",
+    "joined": "1949-04-04",
+    "waveId": "w1949",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "lux",
+    "name": "Luxembourg",
+    "joined": "1949-04-04",
+    "waveId": "w1949",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "dnk",
+    "name": "Denmark",
+    "joined": "1949-04-04",
+    "waveId": "w1949",
+    "note": "Greenland and the Faroe Islands are shown in grey. As North Atlantic islands under Danish jurisdiction, they fall within the treaty area defined in Article 6.",
+    "sourceIds": [
+      "nato-enlargement",
+      "TODO:north-atlantic-treaty"
+    ]
+  },
+  {
+    "id": "nor",
+    "name": "Norway",
+    "joined": "1949-04-04",
+    "waveId": "w1949",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "isl",
+    "name": "Iceland",
+    "joined": "1949-04-04",
+    "waveId": "w1949",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "ita",
+    "name": "Italy",
+    "joined": "1949-04-04",
+    "waveId": "w1949",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "prt",
+    "name": "Portugal",
+    "joined": "1949-04-04",
+    "waveId": "w1949",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "grc",
+    "name": "Greece",
+    "joined": "1952-02-18",
+    "waveId": "w1952",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "tur",
+    "name": "Turkey",
+    "joined": "1952-02-18",
+    "waveId": "w1952",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "deu",
+    "name": "Germany",
+    "joined": "1955-05-06",
+    "waveId": "w1955",
+    "note": "Joined as West Germany in 1955. The former East Germany became part of NATO's area at reunification in 1990.",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "esp",
+    "name": "Spain",
+    "joined": "1982-05-30",
+    "waveId": "w1982",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "cze",
+    "name": "Czech Republic",
+    "joined": "1999-03-12",
+    "waveId": "w1999",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "hun",
+    "name": "Hungary",
+    "joined": "1999-03-12",
+    "waveId": "w1999",
+    "sovietBloc": {
+      "from": "1945-05-08",
+      "to": "1991-07-01"
+    },
+    "sourceIds": [
+      "nato-enlargement",
+      "TODO:soviet-bloc-membership"
+    ]
+  },
+  {
+    "id": "pol",
+    "name": "Poland",
+    "joined": "1999-03-12",
+    "waveId": "w1999",
+    "sovietBloc": {
+      "from": "1945-05-08",
+      "to": "1991-07-01"
+    },
+    "sourceIds": [
+      "nato-enlargement",
+      "TODO:soviet-bloc-membership"
+    ]
+  },
+  {
+    "id": "bgr",
+    "name": "Bulgaria",
+    "joined": "2004-03-29",
+    "waveId": "w2004",
+    "sovietBloc": {
+      "from": "1945-05-08",
+      "to": "1991-07-01"
+    },
+    "sourceIds": [
+      "nato-enlargement",
+      "TODO:soviet-bloc-membership"
+    ]
+  },
+  {
+    "id": "est",
+    "name": "Estonia",
+    "joined": "2004-03-29",
+    "waveId": "w2004",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "lva",
+    "name": "Latvia",
+    "joined": "2004-03-29",
+    "waveId": "w2004",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "ltu",
+    "name": "Lithuania",
+    "joined": "2004-03-29",
+    "waveId": "w2004",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "rou",
+    "name": "Romania",
+    "joined": "2004-03-29",
+    "waveId": "w2004",
+    "sovietBloc": {
+      "from": "1945-05-08",
+      "to": "1991-07-01"
+    },
+    "sourceIds": [
+      "nato-enlargement",
+      "TODO:soviet-bloc-membership"
+    ]
+  },
+  {
+    "id": "svk",
+    "name": "Slovakia",
+    "joined": "2004-03-29",
+    "waveId": "w2004",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "svn",
+    "name": "Slovenia",
+    "joined": "2004-03-29",
+    "waveId": "w2004",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "alb",
+    "name": "Albania",
+    "joined": "2009-04-01",
+    "waveId": "w2009",
+    "sovietBloc": {
+      "from": "1945-05-08",
+      "to": "1968-09-13"
+    },
+    "sourceIds": [
+      "nato-enlargement",
+      "TODO:soviet-bloc-membership"
+    ]
+  },
+  {
+    "id": "hrv",
+    "name": "Croatia",
+    "joined": "2009-04-01",
+    "waveId": "w2009",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "mne",
+    "name": "Montenegro",
+    "joined": "2017-06-05",
+    "waveId": "w2017",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "mkd",
+    "name": "North Macedonia",
+    "joined": "2020-03-27",
+    "waveId": "w2020",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "fin",
+    "name": "Finland",
+    "joined": "2023-04-04",
+    "waveId": "w2023",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "swe",
+    "name": "Sweden",
+    "joined": "2024-03-07",
+    "waveId": "w2024",
+    "sourceIds": [
+      "nato-enlargement"
+    ]
+  },
+  {
+    "id": "sun",
+    "name": "Soviet Union",
+    "sovietBloc": {
+      "from": "1945-05-08",
+      "to": "1991-07-01"
+    },
+    "sourceIds": [
+      "TODO:soviet-bloc-membership"
+    ]
+  },
+  {
+    "id": "rus",
+    "name": "Russia",
+    "sourceIds": []
+  },
+  {
+    "id": "ukr",
+    "name": "Ukraine",
+    "note": "Crimea and occupied parts of the Donetsk and Luhansk regions are hatched; see the notes on those areas.",
+    "sourceIds": []
+  },
+  {
+    "id": "geo",
+    "name": "Georgia",
+    "note": "Abkhazia and South Ossetia are hatched; see the notes on those areas.",
+    "sourceIds": []
+  },
+  {
+    "id": "bih",
+    "name": "Bosnia and Herzegovina",
+    "sourceIds": []
+  },
+  {
+    "id": "mda",
+    "name": "Moldova",
+    "note": "Transnistria is hatched; see its note.",
+    "sourceIds": []
+  },
+  {
+    "id": "blr",
+    "name": "Belarus",
+    "sourceIds": []
+  },
+  {
+    "id": "srb",
+    "name": "Serbia",
+    "sourceIds": []
+  },
+  {
+    "id": "yug",
+    "name": "Yugoslavia",
+    "sourceIds": []
+  },
+  {
+    "id": "ddr",
+    "name": "East Germany",
+    "sovietBloc": {
+      "from": "1945-05-08",
+      "to": "1990-10-03"
+    },
+    "sourceIds": [
+      "TODO:soviet-bloc-membership"
+    ]
+  },
+  {
+    "id": "csk",
+    "name": "Czechoslovakia",
+    "sovietBloc": {
+      "from": "1945-05-08",
+      "to": "1991-07-01"
+    },
+    "sourceIds": [
+      "TODO:soviet-bloc-membership"
+    ]
+  },
+  {
+    "id": "kos",
+    "name": "Kosovo",
+    "note": "Drawn as a country. Some states, including some NATO members, do not recognise Kosovo's independence.",
+    "sourceIds": [
+      "TODO:kosovo-recognition"
+    ]
+  },
+  {
+    "id": "cyp",
+    "name": "Cyprus",
+    "note": "Shown as one country. The dotted line marks Northern Cyprus, which only Turkey recognises.",
+    "sourceIds": [
+      "TODO:northern-cyprus-recognition"
+    ]
+  },
+  {
+    "id": "aut",
+    "name": "Austria",
+    "sourceIds": []
+  },
+  {
+    "id": "che",
+    "name": "Switzerland",
+    "sourceIds": []
+  },
+  {
+    "id": "irl",
+    "name": "Ireland",
+    "sourceIds": []
+  },
+  {
+    "id": "arm",
+    "name": "Armenia",
+    "sourceIds": []
+  },
+  {
+    "id": "aze",
+    "name": "Azerbaijan",
+    "sourceIds": []
+  },
+  {
+    "id": "mlt",
+    "name": "Malta",
+    "sourceIds": []
+  },
+  {
+    "id": "dza",
+    "name": "Algeria",
+    "sourceIds": []
+  },
+  {
+    "id": "mar",
+    "name": "Morocco",
+    "sourceIds": []
+  },
+  {
+    "id": "tun",
+    "name": "Tunisia",
+    "sourceIds": []
+  },
+  {
+    "id": "lby",
+    "name": "Libya",
+    "sourceIds": []
+  },
+  {
+    "id": "egy",
+    "name": "Egypt",
+    "sourceIds": []
+  },
+  {
+    "id": "irn",
+    "name": "Iran",
+    "sourceIds": []
+  },
+  {
+    "id": "irq",
+    "name": "Iraq",
+    "sourceIds": []
+  },
+  {
+    "id": "syr",
+    "name": "Syria",
+    "sourceIds": []
+  },
+  {
+    "id": "jor",
+    "name": "Jordan",
+    "sourceIds": []
+  },
+  {
+    "id": "isr",
+    "name": "Israel",
+    "sourceIds": []
+  },
+  {
+    "id": "lbn",
+    "name": "Lebanon",
+    "sourceIds": []
+  },
+  {
+    "id": "sau",
+    "name": "Saudi Arabia",
+    "sourceIds": []
+  },
+  {
+    "id": "mex",
+    "name": "Mexico",
+    "sourceIds": []
+  },
+  {
+    "id": "cub",
+    "name": "Cuba",
+    "sourceIds": []
+  },
+  {
+    "id": "grl",
+    "name": "Greenland",
+    "partOf": "dnk",
+    "note": "Part of the Kingdom of Denmark. Shown in grey because only members' main national territory is coloured; as a North Atlantic island under Danish jurisdiction, it falls within the treaty area defined in Article 6.",
+    "sourceIds": [
+      "TODO:north-atlantic-treaty"
+    ]
+  },
+  {
+    "id": "fro",
+    "name": "Faroe Islands",
+    "partOf": "dnk",
+    "note": "Part of the Kingdom of Denmark. Shown in grey because only members' main national territory is coloured; as North Atlantic islands under Danish jurisdiction, they fall within the treaty area defined in Article 6.",
+    "sourceIds": [
+      "TODO:north-atlantic-treaty"
+    ]
+  },
+  {
+    "id": "kaz",
+    "name": "Kazakhstan",
+    "sourceIds": []
+  },
+  {
+    "id": "crimea",
+    "name": "Crimea",
+    "partOf": "ukr",
+    "note": "Internationally recognised as part of Ukraine. Controlled by Russia since 2014; Russia declared it annexed in March 2014.",
+    "sourceIds": [
+      "TODO:unga-68-262"
+    ]
+  },
+  {
+    "id": "donetsk",
+    "name": "Occupied parts of Donetsk region",
+    "partOf": "ukr",
+    "note": "Part of Ukraine. Held by Russian-backed forces since 2014. The hatched outline is the Natural Earth area and does not show the wider areas Russia has occupied since 2022.",
+    "sourceIds": [
+      "ne-disputed",
+      "TODO:donbas-2014"
+    ]
+  },
+  {
+    "id": "luhansk",
+    "name": "Occupied parts of Luhansk region",
+    "partOf": "ukr",
+    "note": "Part of Ukraine. Held by Russian-backed forces since 2014. The hatched outline is the Natural Earth area and does not show the wider areas Russia has occupied since 2022.",
+    "sourceIds": [
+      "ne-disputed",
+      "TODO:donbas-2014"
+    ]
+  },
+  {
+    "id": "abkhazia",
+    "name": "Abkhazia",
+    "partOf": "geo",
+    "note": "Part of Georgia. Outside Georgian government control since the war of 1992–93; Russia recognised it as independent in 2008.",
+    "sourceIds": [
+      "TODO:abkhazia"
+    ]
+  },
+  {
+    "id": "south-ossetia",
+    "name": "South Ossetia",
+    "partOf": "geo",
+    "note": "Part of Georgia. Outside Georgian government control since the early 1990s; Russia recognised it as independent in 2008.",
+    "sourceIds": [
+      "TODO:south-ossetia"
+    ]
+  },
+  {
+    "id": "transnistria",
+    "name": "Transnistria",
+    "partOf": "mda",
+    "note": "Part of Moldova. Run by a breakaway administration since 1992, with Russian troops present.",
+    "sourceIds": [
+      "TODO:transnistria"
+    ]
+  },
+  {
+    "id": "n-cyprus",
+    "name": "Northern Cyprus",
+    "partOf": "cyp",
+    "note": "Part of the Republic of Cyprus. Under Turkish Cypriot administration since 1974; only Turkey recognises Northern Cyprus.",
+    "sourceIds": [
+      "TODO:northern-cyprus-recognition"
+    ]
+  },
+  {
+    "id": "chn",
+    "name": "China",
+    "sourceIds": []
+  },
+  {
+    "id": "aus",
+    "name": "Australia",
+    "sourceIds": []
+  },
+  {
+    "id": "nzl",
+    "name": "New Zealand",
+    "sourceIds": []
+  },
+  {
+    "id": "zaf",
+    "name": "South Africa",
+    "sourceIds": []
+  },
+  {
+    "id": "ind",
+    "name": "India",
+    "sourceIds": []
+  },
+  {
+    "id": "bra",
+    "name": "Brazil",
+    "sourceIds": []
+  },
+  {
+    "id": "col",
+    "name": "Colombia",
+    "sourceIds": []
+  },
+  {
+    "id": "ven",
+    "name": "Venezuela",
+    "sourceIds": []
+  },
+  {
+    "id": "ecu",
+    "name": "Ecuador",
+    "sourceIds": []
+  },
+  {
+    "id": "per",
+    "name": "Peru",
+    "sourceIds": []
+  },
+  {
+    "id": "bol",
+    "name": "Bolivia",
+    "sourceIds": []
+  },
+  {
+    "id": "pry",
+    "name": "Paraguay",
+    "sourceIds": []
+  },
+  {
+    "id": "chl",
+    "name": "Chile",
+    "sourceIds": []
+  },
+  {
+    "id": "arg",
+    "name": "Argentina",
+    "sourceIds": []
+  },
+  {
+    "id": "ury",
+    "name": "Uruguay",
+    "sourceIds": []
+  },
+  {
+    "id": "gtm",
+    "name": "Guatemala",
+    "sourceIds": []
+  },
+  {
+    "id": "hnd",
+    "name": "Honduras",
+    "sourceIds": []
+  },
+  {
+    "id": "slv",
+    "name": "El Salvador",
+    "sourceIds": []
+  },
+  {
+    "id": "nic",
+    "name": "Nicaragua",
+    "sourceIds": []
+  },
+  {
+    "id": "cri",
+    "name": "Costa Rica",
+    "sourceIds": []
+  },
+  {
+    "id": "pan",
+    "name": "Panama",
+    "sourceIds": []
+  },
+  {
+    "id": "hti",
+    "name": "Haiti",
+    "sourceIds": []
+  },
+  {
+    "id": "dom",
+    "name": "Dominican Republic",
+    "sourceIds": []
+  },
+  {
+    "id": "eth",
+    "name": "Ethiopia",
+    "sourceIds": []
+  },
+  {
+    "id": "lbr",
+    "name": "Liberia",
+    "sourceIds": []
+  },
+  {
+    "id": "jpn",
+    "name": "Japan",
+    "sourceIds": []
+  },
+  {
+    "id": "mng",
+    "name": "Mongolia",
+    "sourceIds": []
+  },
+  {
+    "id": "afg",
+    "name": "Afghanistan",
+    "sourceIds": []
+  },
+  {
+    "id": "pak",
+    "name": "Pakistan",
+    "sourceIds": []
+  },
+  {
+    "id": "tkm",
+    "name": "Turkmenistan",
+    "sourceIds": []
+  },
+  {
+    "id": "uzb",
+    "name": "Uzbekistan",
+    "sourceIds": []
+  },
+  {
+    "id": "tha",
+    "name": "Thailand",
+    "sourceIds": []
+  }
+]
