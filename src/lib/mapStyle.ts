@@ -48,7 +48,7 @@ const GROUP_FILL: Record<GroupFill, FillSpec> = {
  * second shade, everything else is neutral grey. A card's own map groups (the intro
  * maps) come first. Otherwise only main national territory (kind 'state') is coloured:
  * a colony or other dependency takes a map group only, by its own id or else by its
- * ruler's (the 1945 map, where colonies share their ruler's side of the war).
+ * ruler's (the 1945 map, where colonies are joined into their ruler's empire).
  */
 export function storyFill(card: Card, step: number) {
   const fresh = new Set(newlyJoined(card));
