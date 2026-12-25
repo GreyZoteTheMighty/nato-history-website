@@ -1,4 +1,4 @@
-# Alliance Lines
+# History of NATO
 
 A scroll-driven map explainer of NATO's founding and enlargement. Vite, React and TypeScript; static files for GitHub Pages.
 
@@ -6,7 +6,7 @@ A scroll-driven map explainer of NATO's founding and enlargement. Vite, React an
 
 ## Purpose
 
-Alliance Lines explains how NATO was founded, how it grew, and why some of those steps were
+History of NATO explains how NATO was founded, how it grew, and why some of those steps were
 contested. It is written for general readers and assumes no background knowledge.
 
 The site aims to be neutral. Where the causes or meaning of an event are disputed, it sets out the

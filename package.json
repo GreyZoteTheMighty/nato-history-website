@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.1.0",
   "type": "module",
-  "description": "Alliance Lines: a neutral, scroll-driven map explainer of NATO's founding and enlargement.",
+  "description": "History of NATO: a neutral, scroll-driven map explainer of NATO's founding and enlargement.",
   "scripts": {
     "data:fetch": "node scripts/fetch-data.mjs",
     "data:build": "node scripts/build-map.mjs",
